@@ -1,17 +1,23 @@
 {
-  "report_date": "2026-11-28",
+  "report_date": "2026-12-01",
   "drivers": [
     {
-      "title": "AI関連銘柄の反発が市場を下支え",
-      "detail": "感謝祭休暇明けの米国株市場は、週を通じて乱高下したものの、AI関連株が買戻しを誘発したことで主要指数は上昇した。投資家心理の改善がハイテク銘柄の回復を後押ししたと報じられている。",
-      "source_title": "US Stocks Set to Bounce as Risk Appetite Returns After Holiday - Bloomberg",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWkJ0R2dQX1BpbGtNRlNncDF1aTdiMW9zNlJpQ2VXQXhvQV9aYkt5bE1HdXQ5cF9fYlNlNGFha1BDZkNOeDJrS2RkVk5UbmZaeW16N3RWZ19jUmhVYk5TLVY2ZUI3dkVVbUNhRkJMZXRMSVpuZks2SzAybFJPTGVhOXk0dFhWYTBadDlBamstd2FYaWlNUjd1VkpRRGpUdVEtaWJ2Z3d2SGNQTFpocjNLRTNoZw?oc=5"
+      "title": "ハイテク株の反発と市場の底堅さ",
+      "detail": "11月30日の米国株市場は、主要ハイテク株の買い戻しが主導する形で上昇した。先週からの反発基調が続いており、ウォール街では3週間ぶりとなる2日連続の勝ち越しを記録したことが報じられている。",
+      "source_title": "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdnBIU3Z1NnEzRHFRaWU5d1JOVkNhYms5eFI4emRPNzE2c1FMc2dYNldNekxFeEtnZGF3cS1MZURqTHlJYldCTElrUDlXVlViYVhHWl95U09Oclp5VUlpampmcmEzNUVGT01KM1lybk84UGFfSEM0SHFheFZGc3cxeTRjbENjU3YydllUZ2FsZ0htdXdpSi1EcXJRNkhIdjBvZVlZTFI0LVA0Q2NQelN2Vl8xYTlCejF1ZGJMa1pfenVoUkxBUHpWNVc1MG5laEdBSEc1Zg?oc=5"
     },
     {
-      "title": "ハイテク株のボラティリティ継続",
-      "detail": "AIセクターを巡る不透明感が根強く、ハイテク株の動きには引き続き高いボラティリティが見られる。市場では、今後のAI開発の行方や規制リスクを懸念する専門家の慎重な見方も依然として残っている。",
-      "source_title": "Experts say AI stocks aren’t out of the woods yet as Huang’s hearings near - Fox Business",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiRmtmamp5LWlScm51NmwwZTZYMlh2aEVJd19MVHcwUVpZSWx3RXhCakNqYUZFMWRFSXNpY2FpUU05cjlFN2RCWlNrRW9XUDBFbmxMWDZJOHZDUEU?oc=5"
+      "title": "半導体セクターの投資戦略再編",
+      "detail": "モルガン・スタンレーが半導体セクターの投資戦略を調整し、NVIDIAに代わりブロードコムをトップピックに選定した。目標株価を505ドルに設定し、61％超の上値余地を示唆したことが注目された。",
+      "source_title": "Morgan Stanley adjusts its investment strategy for the semiconductor sector, replacing NVIDIA (NVDA.US) with Broadcom (AVGO.US) as its top pick.",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRm9sZVJRenhCN3lubnJPUE14UDZsNERIaTNrX1Q5ZDRxNUdnUlVUUTdxamY1NGx3ek5aaTJVLTZOMENObF95NS16ZnhVM0hwUDVzOEVoS19PMnZta3dIaVFBS1BqVkNkcVVVLXpOeWkzb2xUOE54UkxXV2JfaUlxR1hwS01jMWNYaV9zVVdMTnZuNEw4RFpOenRMSnJxalZXcEZoT2xQT3BNalFwcjdfNG5zcGgwUVc2TUtN?oc=5"
+    },
+    {
+      "title": "雇用統計を控えたAI関連株の動向",
+      "detail": "週後半に控える米雇用統計の発表を前に、AI関連銘柄が回復基調を見せた。エヌビディアCEOによる公聴会への出席を控え、市場ではAI需要の持続性と規制動向の両面から慎重な見方も継続している。",
+      "source_title": "Nasdaq and S&P 500 Futures Advance as AI Stocks Recover Ahead of US Employment Data: Wall Street",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzltUnRpNlQtbFhrRXc0MnBLeUlMaEdsa3FNeXdnY1VTMTRoaTVpMjg5NmJSbUZBa0J6bVVFRnBBMnJObF80WWFiUDJXQXpQdjdDekZXUzlRN3RnUUg2TDhqUFBYVW1LSHNvRmtvZTJOTE9rYTdBQU1ORUpRRkVkcHdIZnc5WGUyLVFOOEZxdzBCWGJfTEZ3UA?oc=5"
     }
   ]
 }
