@@ -1,23 +1,23 @@
 {
-  "report_date": "2026-12-01",
+  "report_date": "2026-12-02",
   "drivers": [
     {
-      "title": "ハイテク株の反発と市場の底堅さ",
-      "detail": "11月30日の米国株市場は、主要ハイテク株の買い戻しが主導する形で上昇した。先週からの反発基調が続いており、ウォール街では3週間ぶりとなる2日連続の勝ち越しを記録したことが報じられている。",
-      "source_title": "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdnBIU3Z1NnEzRHFRaWU5d1JOVkNhYms5eFI4emRPNzE2c1FMc2dYNldNekxFeEtnZGF3cS1MZURqTHlJYldCTElrUDlXVlViYVhHWl95U09Oclp5VUlpampmcmEzNUVGT01KM1lybk84UGFfSEM0SHFheFZGc3cxeTRjbENjU3YydllUZ2FsZ0htdXdpSi1EcXJRNkhIdjBvZVlZTFI0LVA0Q2NQelN2Vl8xYTlCejF1ZGJMa1pfenVoUkxBUHpWNVc1MG5laEdBSEc1Zg?oc=5"
+      "title": "NVIDIAの株価上昇とAI関連株の回復",
+      "detail": "NVIDIAの株価が堅調に推移し、AI関連株全般が再評価された。このAI市場への楽観的なムードがNasdaqなどハイテク株を中心とした株価指数を押し上げ、市場全体の回復を牽引する主要因となった。",
+      "source_title": "Stock market today: Dow rises, S&P 500 and Nasdaq jump for third day as Nvidia leads AI trade rebound",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc0VlaFhVYy1sTGZNV2laSEg0Tm9nUTdyTkV2UDFjZXQ1S04yZ1A1MENrOEt2dVhGNzJWeU5QTS04T0FzZzFzbFpxMzlhUDljWGJsUVBWWVU5MzdVY1pUV2JrVWNKa282blgxcWFoQ0Q3cVI1amFtMFZ4MXRDanFZVXRhZW0tYzJ2WFR0MUhUTFdLRHRfTV8zWlUtOGFoRk5saW1sNmcxSUF1SW9qOURoQ0VTZ2FUdnhpR0dpeXBmb0ZhMnVtSE8wbVdmVFAxVC1rUGxRZ3oxTGZLSjlybEE?oc=5"
     },
     {
-      "title": "半導体セクターの投資戦略再編",
-      "detail": "モルガン・スタンレーが半導体セクターの投資戦略を調整し、NVIDIAに代わりブロードコムをトップピックに選定した。目標株価を505ドルに設定し、61％超の上値余地を示唆したことが注目された。",
-      "source_title": "Morgan Stanley adjusts its investment strategy for the semiconductor sector, replacing NVIDIA (NVDA.US) with Broadcom (AVGO.US) as its top pick.",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRm9sZVJRenhCN3lubnJPUE14UDZsNERIaTNrX1Q5ZDRxNUdnUlVUUTdxamY1NGx3ek5aaTJVLTZOMENObF95NS16ZnhVM0hwUDVzOEVoS19PMnZta3dIaVFBS1BqVkNkcVVVLXpOeWkzb2xUOE54UkxXV2JfaUlxR1hwS01jMWNYaV9zVVdMTnZuNEw4RFpOenRMSnJxalZXcEZoT2xQT3BNalFwcjdfNG5zcGgwUVc2TUtN?oc=5"
+      "title": "NVIDIA CEOの証言と政府関係への注目",
+      "detail": "フアンCEOによる米議会での証言や、トランプ政権との関係性が投資家の関心を集めた。同社の事業展開や政府との関わりをめぐるニュースが、市場参加者のセンチメントを強気へ傾ける材料となった。",
+      "source_title": "Nvidia CEO testifies live updates: Jensen Huang testifies before members of Congress while company hosts GTC conference across town",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV3F1eTBfY3ZueGM5SjZsRGZzYjVuUzdWZjJBN09yQ25yb2Y4Rno4WmlfWmtXTXhmbENuaWM0MGtQdjRMZGdvTlZ0Y0hRLWI3aHJVT0w5ZVhLb0ZHUEZ2RUJpS2lmbzNhYWdZSXc5VnE5NVd3aC1zSmozWEFPNVpMQ2ZLVE94UUZlT3hWV3Z2ZmVpSmVNNUxwbEtMU2JQbmNPQ2hyN2UxTTg0S2d5R2VRLVhXbHVQY1VuUW9WM20zMldTNkp6M1R3Sk1mUFY?oc=5"
     },
     {
-      "title": "雇用統計を控えたAI関連株の動向",
-      "detail": "週後半に控える米雇用統計の発表を前に、AI関連銘柄が回復基調を見せた。エヌビディアCEOによる公聴会への出席を控え、市場ではAI需要の持続性と規制動向の両面から慎重な見方も継続している。",
-      "source_title": "Nasdaq and S&P 500 Futures Advance as AI Stocks Recover Ahead of US Employment Data: Wall Street",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzltUnRpNlQtbFhrRXc0MnBLeUlMaEdsa3FNeXdnY1VTMTRoaTVpMjg5NmJSbUZBa0J6bVVFRnBBMnJObF80WWFiUDJXQXpQdjdDekZXUzlRN3RnUUg2TDhqUFBYVW1LSHNvRmtvZTJOTE9rYTdBQU1ORUpRRkVkcHdIZnc5WGUyLVFOOEZxdzBCWGJfTEZ3UA?oc=5"
+      "title": "12月相場入りのセンチメント改善",
+      "detail": "低迷した11月の相場を経て、12月の月初からAI関連銘柄を中心とした買い戻しが強まった。ハイテク株の反発は、投資家の間で市場への信頼感が再び高まっていることを示唆する動きとなった。",
+      "source_title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTDJQZ3hGdElIM3plQlpIQTlsQ3REZElyQmxMaWVYOWhDMENpNlN4TXI4NnhpMmVvZDMweUE0YUFnZ05XNjNLN3k0akQ0QTRmeTFfZWVBMGhuM1lMREtBM3JaRXVOemQzcGhwbHhraENHYzFTalBR0gF8QVVfeXFMTzdtemp4aUlIT3U3ejAxempRd3paWHRvVGIzYUhnSmVWSnp3VEhiM3EtOGxpZldzNWRoRlg2MHlSMjFGWmJLeXJfaWluTGkwZ29fTl9iN2pybHQ1RHdFbVViZlh0bHFiZDNLQmdHN1MxYUdyYm5WLUNPaFh2Uw?oc=5"
     }
   ]
 }
