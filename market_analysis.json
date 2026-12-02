@@ -1,23 +1,17 @@
 {
-  "report_date": "2026-12-02",
+  "report_date": "2026-12-03",
   "drivers": [
     {
-      "title": "NVIDIAの株価上昇とAI関連株の回復",
-      "detail": "NVIDIAの株価が堅調に推移し、AI関連株全般が再評価された。このAI市場への楽観的なムードがNasdaqなどハイテク株を中心とした株価指数を押し上げ、市場全体の回復を牽引する主要因となった。",
-      "source_title": "Stock market today: Dow rises, S&P 500 and Nasdaq jump for third day as Nvidia leads AI trade rebound",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc0VlaFhVYy1sTGZNV2laSEg0Tm9nUTdyTkV2UDFjZXQ1S04yZ1A1MENrOEt2dVhGNzJWeU5QTS04T0FzZzFzbFpxMzlhUDljWGJsUVBWWVU5MzdVY1pUV2JrVWNKa282blgxcWFoQ0Q3cVI1amFtMFZ4MXRDanFZVXRhZW0tYzJ2WFR0MUhUTFdLRHRfTV8zWlUtOGFoRk5saW1sNmcxSUF1SW9qOURoQ0VTZ2FUdnhpR0dpeXBmb0ZhMnVtSE8wbVdmVFAxVC1rUGxRZ3oxTGZLSjlybEE?oc=5"
+      "title": "NVIDIA CEOの証言が重石に",
+      "detail": "NVIDIAのジェンスン・フアンCEOが議員の前で証言したことを受け、AI関連株の反発が鈍化し、ハイテク株比率の高いナスダック指数の重石となった可能性がある。",
+      "source_title": "Wall Street mixed, Nasdaq drops after Nvidia CEO Huang appears before lawmakers",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWUl2YW5aWGdKS0RHbWo5YTZGSDN5UWhockYtZFl0NEZFWFVxSDBGV1YtLXo1bDVFZmRCWDBGRTRvN2FWVFk1WW9Tc3YydFdfeTYzRFJCaHpiWkhYbkdTN1FSVl9ZV3Y0eDBhcTFsNWxaTTQ5S3N3T0Z4TjBHUTZsai1mRUxhWjBvbEZZSDlPVWVmc3RwUDhyWEJxRWhsYjRQUEY3cVFqVENEVGdhaE8yRWlTSnZEQ01Lc2t3NnRRYVpkUQ?oc=5"
     },
     {
-      "title": "NVIDIA CEOの証言と政府関係への注目",
-      "detail": "フアンCEOによる米議会での証言や、トランプ政権との関係性が投資家の関心を集めた。同社の事業展開や政府との関わりをめぐるニュースが、市場参加者のセンチメントを強気へ傾ける材料となった。",
-      "source_title": "Nvidia CEO testifies live updates: Jensen Huang testifies before members of Congress while company hosts GTC conference across town",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV3F1eTBfY3ZueGM5SjZsRGZzYjVuUzdWZjJBN09yQ25yb2Y4Rno4WmlfWmtXTXhmbENuaWM0MGtQdjRMZGdvTlZ0Y0hRLWI3aHJVT0w5ZVhLb0ZHUEZ2RUJpS2lmbzNhYWdZSXc5VnE5NVd3aC1zSmozWEFPNVpMQ2ZLVE94UUZlT3hWV3Z2ZmVpSmVNNUxwbEtMU2JQbmNPQ2hyN2UxTTg0S2d5R2VRLVhXbHVQY1VuUW9WM20zMldTNkp6M1R3Sk1mUFY?oc=5"
-    },
-    {
-      "title": "12月相場入りのセンチメント改善",
-      "detail": "低迷した11月の相場を経て、12月の月初からAI関連銘柄を中心とした買い戻しが強まった。ハイテク株の反発は、投資家の間で市場への信頼感が再び高まっていることを示唆する動きとなった。",
-      "source_title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
-      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTDJQZ3hGdElIM3plQlpIQTlsQ3REZElyQmxMaWVYOWhDMENpNlN4TXI4NnhpMmVvZDMweUE0YUFnZ05XNjNLN3k0akQ0QTRmeTFfZWVBMGhuM1lMREtBM3JaRXVOemQzcGhwbHhraENHYzFTalBR0gF8QVVfeXFMTzdtemp4aUlIT3U3ejAxempRd3paWHRvVGIzYUhnSmVWSnp3VEhiM3EtOGxpZldzNWRoRlg2MHlSMjFGWmJLeXJfaWluTGkwZ29fTl9iN2pybHQ1RHdFbVViZlh0bHFiZDNLQmdHN1MxYUdyYm5WLUNPaFh2Uw?oc=5"
+      "title": "半導体株の上昇が一服し混迷",
+      "detail": "これまで力強い上昇を見せていた半導体株の勢いが一時停止したことで、米国市場全体が方向感を欠く展開となった。投資家は慎重な姿勢を強めている。",
+      "source_title": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5"
     }
   ]
 }
