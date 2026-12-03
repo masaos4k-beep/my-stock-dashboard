@@ -1,17 +1,23 @@
 {
-  "report_date": "2026-12-03",
+  "report_date": "2026-12-04",
   "drivers": [
     {
-      "title": "NVIDIA CEOの証言が重石に",
-      "detail": "NVIDIAのジェンスン・フアンCEOが議員の前で証言したことを受け、AI関連株の反発が鈍化し、ハイテク株比率の高いナスダック指数の重石となった可能性がある。",
-      "source_title": "Wall Street mixed, Nasdaq drops after Nvidia CEO Huang appears before lawmakers",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWUl2YW5aWGdKS0RHbWo5YTZGSDN5UWhockYtZFl0NEZFWFVxSDBGV1YtLXo1bDVFZmRCWDBGRTRvN2FWVFk1WW9Tc3YydFdfeTYzRFJCaHpiWkhYbkdTN1FSVl9ZV3Y0eDBhcTFsNWxaTTQ5S3N3T0Z4TjBHUTZsai1mRUxhWjBvbEZZSDlPVWVmc3RwUDhyWEJxRWhsYjRQUEY3cVFqVENEVGdhaE8yRWlTSnZEQ01Lc2t3NnRRYVpkUQ?oc=5"
+      "title": "NVIDIAのCEO公聴会によるAI関連株への圧力",
+      "detail": "NVIDIAのジェンスン・フアンCEOが上院公聴会で証言を行い、その内容が市場で懸念を呼びました。半導体株やAI関連株の重石となり、市場全体のボラティリティを誘発する一因となった可能性があります。",
+      "source_title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony - WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5"
     },
     {
-      "title": "半導体株の上昇が一服し混迷",
-      "detail": "これまで力強い上昇を見せていた半導体株の勢いが一時停止したことで、米国市場全体が方向感を欠く展開となった。投資家は慎重な姿勢を強めている。",
-      "source_title": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5"
+      "title": "NVIDIAの輸出調査報道と半導体指数の急落",
+      "detail": "NVIDIAが輸出調査の対象となっているとの報道を受け、ハイテク株全般に売りが波及しました。これにより、フィラデルフィア半導体指数が大幅に下落し、AIセクターの再評価が進む展開となりました。",
+      "source_title": "Nvidia Named in Export Probe, Dragging Down AI Stocks; Dow Extends Winning Streak to 7, Philadelphia Semiconductor Index Plunges 2.59% - BigGo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BLU5ObmFJZkJPWDItUU9iYmF0YkJyd1NWNDdRdV80R2FnYklOTXZkZTcybHJ4UWMzejRfVm1KZTBxcTFJSEt3VVcwVUlYRE1KMHo2ZTg4cGNBc202VEpiMjJtVWNuSXRybHI0Y3IxUW5vcnJvZUE?oc=5"
+    },
+    {
+      "title": "ハイテク株への回転売りと市場のまちまち展開",
+      "detail": "市場ではハイテク株から他のセクターへの資金の回転売り（ローテーション）が観測されました。これにより、NASDAQ指数が圧力を受ける一方で、市場全体は方向感の定まらない動きを強めました。",
+      "source_title": "Stocks Settle Mixed on Rotation Out of Tech - Nasdaq",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNRy1ocHFvUFkta2NfSjI4Q1owSWc5SENTUlV4ZkVmNGZLNThicWNNdHMwTnlUbEJ6Qmh1MTY0bExoSDBUSnlTWnpVclJNQUI1ZHhldEVSeU5XVU1pZW1jMWE1MFdpQUpZajVPTEg0REtvNXpnMkFjbQ?oc=5"
     }
   ]
 }
