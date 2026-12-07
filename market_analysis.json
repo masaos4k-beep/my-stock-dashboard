@@ -1,23 +1,17 @@
 {
-  "report_date": "2026-12-05",
+  "report_date": "2026-12-08",
   "drivers": [
     {
-      "title": "OpenAI収益減速懸念でハイテク株売り",
-      "detail": "OpenAIの収益成長が鈍化しているとの報道を受け、AI関連銘柄を中心にハイテク株全般に売りが広がった。NASDAQが約2%下落するなど、市場全体がAI投資の先行きに対する懸念からリスクオフの動きを強めた。",
-      "source_title": "AI Stocks Slide And Nasdaq Futures Fall After Report Of OpenAI’s Revenue Woes",
-      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRG9tZ21vSlIzVTYzbUJIWDExbVdIVXRSQ1l6c0NoVHVhYmJqc095dUEzOHhOQXBqUEdmZVBGdjB4eHcwTmRyUWZfaDBhYTF5emlkcjc3R2NLNUU1Z1dOUVVrT1M1X0lUMmVpTm1BbGp6NUtLTzlHNFNCWWJqdVNpZllONzgtMGtlWlN2S0VBSTZHblp6UWhucWNMZzEyV2lRaEVLQnlHb3RWRWczTlJvblZRYlJYclFld3ZLT05xRGpzWGFSbmVWNWVB?oc=5"
+      "title": "テスラ株が急落し市場を押し下げ",
+      "detail": "テスラとスペースXの合併協議終了の報道などを受け、テスラ株が10%近く急落。この動きがハイテク株全体に波及し、ナスダックをはじめとする主要株価指数の大幅な下落を誘発した。",
+      "source_title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5"
     },
     {
-      "title": "Nvidiaの提出書類遅延が市場を圧迫",
-      "detail": "Nvidiaの第10-Q四半期報告書の提出が遅延していることが報じられ、同社株は7%急落。これがAIセクター全体の投資家心理を冷やし、ハイテク株を主導した下げの大きな要因となった。",
-      "source_title": "Stocks slip on Nvidia filing delay",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5"
-    },
-    {
-      "title": "米雇用の弱さ浮き彫りで株価下落",
-      "detail": "市場予想を下回る米国の雇用関連データが発表された。景気の先行きに対する懸念と、AIトレードへの逆風が重なったことで、ダウ平均やNASDAQなど主要株価指数は広範囲で売り優勢の展開となった。",
-      "source_title": "Stocks fall, bonds rise amid soft U.S. jobs data, revived AI anxieties",
-      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbkdWWk5vYXpUX1JpMUpLZktmRVhrdW4wTjZrZEFDTXdnMmNVc0pnTXBjMXF6SG0yVkZoWlhUVDdtM0ZsVC1hazBRd0pXRXdKWE9IR0pXQVJ1M1BYWmZYYVZKSVpFZnN1T2J0Y2xfaVhTcGctbHd1dGNfUGVYeHhPRDFtYTcxNlAyeHJfS2owVVFsdFA0TnFMR1l4aGxYWVNuckdTR3pZTmpvN1pKelY0cHZvSVJSU0JCelFGRlNKSHd5Yi1VdVltVDB3?oc=5"
+      "title": "AI成長への懸念でハイテク株安",
+      "detail": "AI関連銘柄の成長見通しに対する懸念が高まったほか、エヌビディアの財務報告の遅延や輸出規制への懸念が投資家心理を悪化させ、半導体株や大型ハイテク株を中心に売りが強まった。",
+      "source_title": "US Chip Stocks Fall on Nvidia Filing and Export Concerns",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2lDbC1RMEhGV1JucHhXb3JLQ0xCbzc0MFZhT3I0T3owX1UzSU9rd2VqNG1oM1NTbnFmTHRnRjh3TTBoRlkzRjRzXzRudzZlTmd3OWZQQlphamVyMkRnU0FNc1B5VGF1V2NEREY5TDZJNFJGMkxKNmRVU0lKM0c5UmU5a3l1Z3lON3RGaXprUno5cVE?oc=5"
     }
   ]
 }
