@@ -1,23 +1,23 @@
 {
-  "report_date": "2026-12-10",
+  "report_date": "2026-12-11",
   "drivers": [
     {
-      "title": "FRBによる利上げ決定で市場が反応",
-      "detail": "2026年12月9日、FRBが全会一致で利上げを決定したことを受け、株式市場では警戒感が強まり、主要指数は方向感に乏しい展開となりました。今後のさらなる利上げへの懸念が投資家心理を圧迫した可能性があります。",
-      "source_title": "Stocks Slip on Unanimous Fed Rate Hike - Nasdaq",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUOVM4VzhJLVZXemR3cUZnSHVNVGtEUno3Vk51MzNFek5USS0wakZlRFpXTHpPZ2dDTENocDlRZFZjVkpkNVBqZEZqcllBYi1xY0k3YzR6b2c3dWRWQmxzQVV5Zm55OGpKZi1QcGlDdlQ5Tk5oU2c?oc=5"
+      "title": "FRBの金融引き締めへの懸念が拡大",
+      "detail": "連邦準備制度理事会（FRB）の利上げ継続および強気な金融政策の姿勢が示唆されたことを受け、投資家心理が冷え込み、市場全体で売りが加速する結果となりました。",
+      "source_title": "Stocks tank after Fed hikes rates and signals more are on the way",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5"
     },
     {
-      "title": "AI関連銘柄に法規制の警戒感",
-      "detail": "米国のエリザベス・ウォーレン上院議員がAI企業を次なる規制ターゲットとして示唆したと報じられました。これにより、高成長を維持してきたAI・テクノロジー分野の先行きに対する不透明感が投資家の間で高まっています。",
-      "source_title": "Exclusive | Elizabeth Warren’s Next Target: AI Companies - WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORXBSTEFrbHFLai1fSlNmTGt5aU9IcWc5T01rSGZDNnNyVmtWZVU2MG5JTExObWxFS2dlUGdWUUp0ajJ6QloxYnQ5azJyelBFT2dXYnJKN0g1X191c19JSGYxTzJncmtjOV80eGc3VHRTWjliYWtkb25wMDRvZ1J3b1k0TjB0TW1XaUhCN0pXaHE?oc=5"
+      "title": "AI関連の資金調達リスクが重石に",
+      "detail": "AIデータセンター向け投資の資金調達懸念が浮上し、NVIDIAなど主要なハイテク・半導体株が急落。AIブームに対する期待が揺らぎ、セクター全体に売り圧力が波及しました。",
+      "source_title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
     },
     {
-      "title": "Anthropic社の指数採用発表",
-      "detail": "Anthropic社が12月21日付でNasdaq-100指数に採用されることが発表されました。歴史的な統計では指数採用前の銘柄には特有の値動きが生じることが多く、AI関連セクター内での個別銘柄の動向に注目が集まっています。",
-      "source_title": "Anthropic Will Join the Nasdaq-100 on Dec. 21. History Says This Is What Happens to Stocks Before Index Inclusion. - The Motley Fool",
-      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQjB5QXhGNGNaZ3pCSGNTR0FDdVVfVmZrZm42VnE5TkVSbERnNno3UlRSdWpwYzZ4VER0Y3d5RVpLR1poWkJzVmxpbjB3VUlNYTJ0dHdwSm01MjZTQU54bHYyN3RXRnlRY2VqMlM2NzhOQ1BMeWdYWl91UlF5V21wMEN5bU92bk5odkItdVJuNVBHN19qR0dxX05LRm1BQm53T3lSbmtnUlotWFh2ZTlScWVKV0g5cHJsa1BXcmtKa1JXSXRETDBMMnBFUXJnZlZBeUs0NzZBNG00TUNlYUFSYTRMREtGWERWZ0E?oc=5"
+      "title": "NVIDIAが低水準へ急落し波及",
+      "detail": "AI半導体の旗手であるNVIDIAが、規制リスクや財務報告に関連する不透明感から急落。これがハイテク市場全体の投資意欲を大幅に低下させる主要因となりました。",
+      "source_title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
     }
   ]
 }
