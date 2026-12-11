@@ -1,22 +1,22 @@
 {
-  "report_date": "2026-12-11",
+  "report_date": "2026-12-12",
   "drivers": [
     {
-      "title": "FRBの金融引き締めへの懸念が拡大",
-      "detail": "連邦準備制度理事会（FRB）の利上げ継続および強気な金融政策の姿勢が示唆されたことを受け、投資家心理が冷え込み、市場全体で売りが加速する結果となりました。",
+      "title": "FRBによる利上げ方針が重石",
+      "detail": "米連邦準備制度理事会（FRB）が金利の引き上げを決定し、今後も継続的な利上げを示唆したことが市場の重石となりました。金融引き締め環境の長期化懸念が投資家心理を冷やし、ハイテク株を中心に売りが広がりました。",
       "source_title": "Stocks tank after Fed hikes rates and signals more are on the way",
       "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5"
     },
     {
-      "title": "AI関連の資金調達リスクが重石に",
-      "detail": "AIデータセンター向け投資の資金調達懸念が浮上し、NVIDIAなど主要なハイテク・半導体株が急落。AIブームに対する期待が揺らぎ、セクター全体に売り圧力が波及しました。",
-      "source_title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
+      "title": "AI関連の成長鈍化懸念が浮上",
+      "detail": "AI分野の資金調達環境に対する不透明感や成長鈍化への懸念が投資家の間で高まっています。市場全体を牽引してきたAI関連株において、過熱感の修正や将来的な需要に対する慎重な見方が広がり、売りを誘発する要因となりました。",
+      "source_title": "U.S. stocks on track to end week with losses amid inflation and AI funding fears",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTFqcWNXanB1ckducEZXalhNaVpkdk1VSDN4VFRKdXRuQ3hzM2NzbFRsQUFUQVp2R2lwVXNxZ25uSFdSMGlyQ3BLRkFOU01qSmFKQzB0TFFJd19TUnpRZ3phSjRjZWVMb1hkaHIyUlNoS1BZcWNtSGNCWEZpYTdqdjYzYjFOQlRGMi1Z?oc=5"
     },
     {
-      "title": "NVIDIAが低水準へ急落し波及",
-      "detail": "AI半導体の旗手であるNVIDIAが、規制リスクや財務報告に関連する不透明感から急落。これがハイテク市場全体の投資意欲を大幅に低下させる主要因となりました。",
-      "source_title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+      "title": "NVIDIA株の急落が市場を圧迫",
+      "detail": "半導体大手NVIDIAが、対中輸出規制への対応や新たな監視対象となったことで株価が急落しました。AI市場の象徴的企業である同社の低迷は、セクター全体のリスク許容度を低下させ、他のハイテク株へも売り圧力が波及しました。",
+      "source_title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
       "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
     }
   ]
