@@ -1,23 +1,23 @@
 {
-  "report_date": "2026-12-12",
+  "report_date": "2026-12-15",
   "drivers": [
     {
-      "title": "FRBによる利上げ方針が重石",
-      "detail": "米連邦準備制度理事会（FRB）が金利の引き上げを決定し、今後も継続的な利上げを示唆したことが市場の重石となりました。金融引き締め環境の長期化懸念が投資家心理を冷やし、ハイテク株を中心に売りが広がりました。",
-      "source_title": "Stocks tank after Fed hikes rates and signals more are on the way",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5"
+      "title": "AI成長懸念が再浮上し株価重石",
+      "detail": "AI関連銘柄や半導体株に対する市場の懸念が根強く残り、ウォール街で売りが強まった。AI投資の持続性や先行きへの不透明感が意識され、ハイテク株全体の重石となった可能性がある。",
+      "source_title": "Wall Street falls with chip stocks; AI concerns linger",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5"
     },
     {
-      "title": "AI関連の成長鈍化懸念が浮上",
-      "detail": "AI分野の資金調達環境に対する不透明感や成長鈍化への懸念が投資家の間で高まっています。市場全体を牽引してきたAI関連株において、過熱感の修正や将来的な需要に対する慎重な見方が広がり、売りを誘発する要因となりました。",
-      "source_title": "U.S. stocks on track to end week with losses amid inflation and AI funding fears",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTFqcWNXanB1ckducEZXalhNaVpkdk1VSDN4VFRKdXRuQ3hzM2NzbFRsQUFUQVp2R2lwVXNxZ25uSFdSMGlyQ3BLRkFOU01qSmFKQzB0TFFJd19TUnpRZ3phSjRjZWVMb1hkaHIyUlNoS1BZcWNtSGNCWEZpYTdqdjYzYjFOQlRGMi1Z?oc=5"
+      "title": "オラクル決算控えハイテク株変動",
+      "detail": "オラクルの決算発表を控え、ハイテク株が方向感を欠く展開となった。AIへの期待と過熱感への警戒が交錯し、セクター全体で不安定な値動きを示唆する動きが見られた。",
+      "source_title": "Stock Market Today: Wall Street Sinks at Midday, Anthropic Bucks the Selloff Ahead of Oracle Earnings",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjJZNW9GdlpZVEpEU0xhTXYxa01uZWNiclgwZHFQVDJkVlh6NHZTcTBpeVR5TWkteGxMR0VobG1xRGphZ0c3cldLOWxDakZPYnJEVUZvZzVfU1FxTTF0NHBXcDBUQUZnWFRjaFFTVS0tWGhkM3RXUjJrMFFsVnp1NmlhQ2I5TXZGSVAtWkJvSkpxNzVIYXZTX1phS29vQTZ4?oc=5"
     },
     {
-      "title": "NVIDIA株の急落が市場を圧迫",
-      "detail": "半導体大手NVIDIAが、対中輸出規制への対応や新たな監視対象となったことで株価が急落しました。AI市場の象徴的企業である同社の低迷は、セクター全体のリスク許容度を低下させ、他のハイテク株へも売り圧力が波及しました。",
-      "source_title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
+      "title": "NVIDIAに過度な懸念の広がり",
+      "detail": "NVIDIAに対して市場で慎重な見方が強まっており、株価が新たな安値を記録した。投資家はAI銘柄の成長余力とバリュエーションの妥当性を見極めようとしており、売り圧力が継続している。",
+      "source_title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now?",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0E1S0FhYlM1WHVGb2dWNTdFcVNkbDhHdjIzZzIxeC1wNnpvQ284TG5kOE1JRXhFN3REVDc1WXYzSU5taktqRHhCMDU5Sld6cTFEa1Mza0RqeHAyUGRVNE5oMXRqTExDSVpWbE15UFA4RG9zTEk2VlE2SktqVVQ4eg?oc=5"
     }
   ]
 }
