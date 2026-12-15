@@ -1,23 +1,17 @@
 {
-  "report_date": "2026-12-15",
+  "report_date": "2026-12-16",
   "drivers": [
     {
-      "title": "AI成長懸念が再浮上し株価重石",
-      "detail": "AI関連銘柄や半導体株に対する市場の懸念が根強く残り、ウォール街で売りが強まった。AI投資の持続性や先行きへの不透明感が意識され、ハイテク株全体の重石となった可能性がある。",
-      "source_title": "Wall Street falls with chip stocks; AI concerns linger",
+      "title": "ハイテク株への懸念強まり続落",
+      "detail": "AI関連の需要や資金調達に対する投資家の不透明感から、ハイテク銘柄への売りが継続しました。これに加えて、NASDAQ-100指数がテクニカル指標の「デッドクロス」を形成したことも、市場心理を冷やす要因となりました。",
+      "source_title": "Wall Street indexes fall 1% as AI concerns persist",
       "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5"
     },
     {
-      "title": "オラクル決算控えハイテク株変動",
-      "detail": "オラクルの決算発表を控え、ハイテク株が方向感を欠く展開となった。AIへの期待と過熱感への警戒が交錯し、セクター全体で不安定な値動きを示唆する動きが見られた。",
-      "source_title": "Stock Market Today: Wall Street Sinks at Midday, Anthropic Bucks the Selloff Ahead of Oracle Earnings",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjJZNW9GdlpZVEpEU0xhTXYxa01uZWNiclgwZHFQVDJkVlh6NHZTcTBpeVR5TWkteGxMR0VobG1xRGphZ0c3cldLOWxDakZPYnJEVUZvZzVfU1FxTTF0NHBXcDBUQUZnWFRjaFFTVS0tWGhkM3RXUjJrMFFsVnp1NmlhQ2I5TXZGSVAtWkJvSkpxNzVIYXZTX1phS29vQTZ4?oc=5"
-    },
-    {
-      "title": "NVIDIAに過度な懸念の広がり",
-      "detail": "NVIDIAに対して市場で慎重な見方が強まっており、株価が新たな安値を記録した。投資家はAI銘柄の成長余力とバリュエーションの妥当性を見極めようとしており、売り圧力が継続している。",
-      "source_title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now?",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0E1S0FhYlM1WHVGb2dWNTdFcVNkbDhHdjIzZzIxeC1wNnpvQ284TG5kOE1JRXhFN3REVDc1WXYzSU5taktqRHhCMDU5Sld6cTFEa1Mza0RqeHAyUGRVNE5oMXRqTExDSVpWbE15UFA4RG9zTEk2VlE2SktqVVQ4eg?oc=5"
+      "title": "半導体株の下落が市場の重石に",
+      "detail": "NVIDIAが下落するなど、主要半導体銘柄が弱含みました。同社による中国向け出荷停止の報や、投資家の間での利益確定売りが広がり、相場全体を押し下げる圧力となりました。セクター全体への懸念が高まっています。",
+      "source_title": "Stocks End Lower as Chip Stocks Crumble",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BZFBnSU5kd2lvSWJEYy1wM1BadXNweXBiQmQ2Q3JQZlNJS1hJQ1VtWVZzbG9nSnNUREMzWnFweEVwZm9OMy1BaE9ndTJMTXp5NHF1SjB3RFh1RVNfNUpmUXFjTlRhTXhqTEtobU15aHdYWnVzY0k4?oc=5"
     }
   ]
 }
