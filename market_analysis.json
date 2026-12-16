@@ -1,17 +1,23 @@
 {
-  "report_date": "2026-12-16",
+  "report_date": "2026-12-17",
   "drivers": [
     {
-      "title": "ハイテク株への懸念強まり続落",
-      "detail": "AI関連の需要や資金調達に対する投資家の不透明感から、ハイテク銘柄への売りが継続しました。これに加えて、NASDAQ-100指数がテクニカル指標の「デッドクロス」を形成したことも、市場心理を冷やす要因となりました。",
-      "source_title": "Wall Street indexes fall 1% as AI concerns persist",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5"
+      "title": "ハイテク株が急反発し市場を牽引",
+      "detail": "12月中旬の急激な下落局面を経て、12月16日の米国市場ではハイテク株が反発した。AI関連株や半導体株が買い戻されたことで、NASDAQを中心に市場全体が上昇し、主要指数はここ数週間で最大の上昇率を記録した。",
+      "source_title": "U.S. Stocks Rise as Tech Bounces Back",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5"
     },
     {
-      "title": "半導体株の下落が市場の重石に",
-      "detail": "NVIDIAが下落するなど、主要半導体銘柄が弱含みました。同社による中国向け出荷停止の報や、投資家の間での利益確定売りが広がり、相場全体を押し下げる圧力となりました。セクター全体への懸念が高まっています。",
-      "source_title": "Stocks End Lower as Chip Stocks Crumble",
-      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BZFBnSU5kd2lvSWJEYy1wM1BadXNweXBiQmQ2Q3JQZlNJS1hJQ1VtWVZzbG9nSnNUREMzWnFweEVwZm9OMy1BaE9ndTJMTXp5NHF1SjB3RFh1RVNfNUpmUXFjTlRhTXhqTEtobU15aHdYWnVzY0k4?oc=5"
+      "title": "半導体株が米中協力の報で急伸",
+      "detail": "NVIDIAやマイクロン・テクノロジーなどの半導体銘柄が大幅に上昇した。中国側が、トランプ氏が半導体分野での協力に言及したとする報告を発表したことが、投資家心理を改善させ、チップセクターの強い買いを誘発した。",
+      "source_title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5"
+    },
+    {
+      "title": "大型テック企業の提携がAI懸念緩和",
+      "detail": "Appleとマイクロンによる85億ドル規模の取引発表などが好感された。AI需要に対する不透明感が投資家の重石となっていたが、主要企業の具体的な提携や前向きな材料が、AI関連銘柄への懸念を緩和させる結果となった。",
+      "source_title": "U.S. Stocks Rise After Tech Deals Ease AI Fears",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZkJfUnZOM1Y1YUR4bkt1aVJManRwYnM1YTl6clNsZXd3aGVJNmhqdFl0M2pDRGpHWWVXemJxbTlrcnRkMHhIMFR5bnZtb3NRWmRoZTZaamRYaWFnQkFZTDdJTHVOS2kxc0tnTlFkSjhzU0dnR2Z5dFR1QVBvTXFlUDNjbzdGWDV0Vkl6bmVhdHJJalZl?oc=5"
     }
   ]
 }
