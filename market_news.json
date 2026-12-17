@@ -1,54 +1,90 @@
 {
-  "collected_at": "2026-12-17T07:06:44.434963+09:00",
-  "count": 44,
+  "collected_at": "2026-12-18T07:06:56.443374+09:00",
+  "count": 43,
   "news": [
     {
-      "title": "Stock Market on Dec. 14, 2026: Dow, S&P 500 and Nasdaq close sharply lower, with tech stocks under pressure ahead of Oracle's earnings results — live updates - MarketWatch",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjQwbW5PZFFlZkFXRUU0NzVWTDUxZDlyNURfVHRrV2I5emdLLTJrbF9kRXBKVTFySm1qbDIzSXM3NjQybGV0dVZpdk9fNmFmX2lQS2dOVzZVZVZtY3NfWGlZNXZJZUdjZHFDR3pSdTNsa253NTd1YXRoV2kxX3VJMFpUbUhDZmhXdGNMcndkaWl1WnI3YzBrVnVDUklLOTEzekNWZm5veFRsWU9TaHhQWVoxY2pFSDFaQmF0Rk1RQS0?oc=5\" target=\"_blank\">Stock Market on Dec. 14, 2026: Dow, S&P 500 and Nasdaq close sharply lower, with tech stocks under pressure ahead of Oracle's earnings results — live updates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjQwbW5PZFFlZkFXRUU0NzVWTDUxZDlyNURfVHRrV2I5emdLLTJrbF9kRXBKVTFySm1qbDIzSXM3NjQybGV0dVZpdk9fNmFmX2lQS2dOVzZVZVZtY3NfWGlZNXZJZUdjZHFDR3pSdTNsa253NTd1YXRoV2kxX3VJMFpUbUhDZmhXdGNMcndkaWl1WnI3YzBrVnVDUklLOTEzekNWZm5veFRsWU9TaHhQWVoxY2pFSDFaQmF0Rk1RQS0?oc=5",
-      "published": "Mon, 14 Dec 2026 22:44:00 GMT"
+      "title": "Chip Stocks Add $900 Billion in a Day: Nvidia Alone Just Gained an Entire Intel - Benzinga",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNS3ZuWkdqbWdDZkdoVUNYNE1xYmpEbml4TjNqU0RnTmpFOVZCTzFtNEFiWDlzSGVnbmhtN19OSWNVZm11RlZSOFJlZkxyWENpSm5aVzBLSU9HMVlacy12czVvUURlX01zcFQ2S0N0cG5oUEFJeGVMNUEzTnBGNHRmWnFXczQxY2JRRDN3TTFzZ2x5ZU9hdVBuaTA5YW90LWQyNlZLVFZZUkZkRHhs?oc=5\" target=\"_blank\">Chip Stocks Add $900 Billion in a Day: Nvidia Alone Just Gained an Entire Intel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Benzinga</font>",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS3ZuWkdqbWdDZkdoVUNYNE1xYmpEbml4TjNqU0RnTmpFOVZCTzFtNEFiWDlzSGVnbmhtN19OSWNVZm11RlZSOFJlZkxyWENpSm5aVzBLSU9HMVlacy12czVvUURlX01zcFQ2S0N0cG5oUEFJeGVMNUEzTnBGNHRmWnFXczQxY2JRRDN3TTFzZ2x5ZU9hdVBuaTA5YW90LWQyNlZLVFZZUkZkRHhs?oc=5",
+      "published": "Thu, 17 Dec 2026 21:05:02 GMT"
     },
     {
-      "title": "U.S. Stocks Rise as Tech Bounces Back - WSJ",
-      "description": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5\" target=\"_blank\">U.S. Stocks Rise as Tech Bounces Back</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font></li><li><a href=\"https://news.google.com/rss/articles/CBMi2AJBVV95cUxNODRPaWRTVEZEV3FWY1FCbWQ3VmxCMEwtLUV2d0hPMDctQkM0U0xiQWo4UlNNalRqV3NZdHp4bVBzR1Z6QlV1WHVKWTcwaDFOZ3M2LXhMeDZKcHlLNHlDaUh1MHVVVGtHcTNHTUstWlJKX3prVzM3NlpDXzVaekxNRU1CZjhmdGhJQkIxN0w5OGNEbGZSQmhRclBZVzlVR29YNF8wdld4emlQUURRX3A5eExveE9uWUxzQ1JSaXRpeDU2MUI0dmlPSk9FZ1pybGo1eDA1enBPeWxUWEM4Nk9JMlI0UEdKRFlnejJ5RDQ3SmNqVExSSEtzRFBGcklZamxlSE1jS2pvLUtEQ0t2NExiVlpTM1ZNUlZzRTQ5MWxlWUVXUjBmbWMwaXgzU2FDdTZ2Y1lTYlJJVWpKbW5vYTlTMnlMRTkxVTgxRDRUUy1SZkRhTjdnSzRpTQ?oc=5\" target=\"_blank\">Dow closes up 200 points, S&P 500 and Nasdaq rise as tech stocks bounce off a sharp December selloff</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font></li><li><a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnNkWTl3M1B1elZVUU43d0lPSjE1YkJxNHJna2NpZjBoeDNqYk9VZmx0bFRSaU8xdy1BTExMWWpjY2RHUWJVSDgwVDRzTzZEdExLdnhpZlE1VUdvWDFBS1RFTVdCQUJWd3pnY21VaU5rbVJob0ZHRnhObENNYUFha0hlR2JVVUpYTnFzOXhST2Z4aVhiemtXbm9tTldpVzFRc0N5YmZVakpWQ29GUkdHcWpvYlI0c3NGZXMtZzBkYzg1LS03ZGp4VmFseGRSeUFCVms3aw?oc=5\" target=\"_blank\">Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font></li></ol>",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5",
-      "published": "Wed, 16 Dec 2026 19:19:00 GMT"
+      "title": "Micron: It's Just Never Good Enough (NASDAQ:MU) - Seeking Alpha",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9sLWJqekFfZjRVbzBfZ2x1VHZRQ1BPS2p0V25ha2w5MTRORlM3clYxUHFPOTFueVZMVE5yZG1MX2NwTnRfTnJvTlNVT2FfS05XaFlYcHZsQktSNkVGRFdCUklFUzZXQmVNQ1U5NXlDZ0h3REE2dnYtS29CVm9SOFU?oc=5\" target=\"_blank\">Micron: It's Just Never Good Enough (NASDAQ:MU)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sLWJqekFfZjRVbzBfZ2x1VHZRQ1BPS2p0V25ha2w5MTRORlM3clYxUHFPOTFueVZMVE5yZG1MX2NwTnRfTnJvTlNVT2FfS05XaFlYcHZsQktSNkVGRFdCUklFUzZXQmVNQ1U5NXlDZ0h3REE2dnYtS29CVm9SOFU?oc=5",
+      "published": "Thu, 17 Dec 2026 22:00:46 GMT"
     },
     {
-      "title": "The Smartest Consumer Stocks to Buy While Tech Stocks Stumble - The Motley Fool",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1o4dlc0UjNldWlPbzZxdm0xRGM0MFVhb25CNXl4TFNlSjVzdGd2WHIzYkNpWHN4b3lwOWpaYWowWFZyT1NEYzNwSk1HeXhfWXU5b0dNbTNCODQxZFRjX1RsakdmUGxiaVY3d0NUN2hyakE2RGpBZTBkMkJabllHUzRsWDVGbzZfTXdaSnprdjY2azhwNHVLSmdUUG5HRTJ1UFJIUnctOA?oc=5\" target=\"_blank\">The Smartest Consumer Stocks to Buy While Tech Stocks Stumble</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1o4dlc0UjNldWlPbzZxdm0xRGM0MFVhb25CNXl4TFNlSjVzdGd2WHIzYkNpWHN4b3lwOWpaYWowWFZyT1NEYzNwSk1HeXhfWXU5b0dNbTNCODQxZFRjX1RsakdmUGxiaVY3d0NUN2hyakE2RGpBZTBkMkJabllHUzRsWDVGbzZfTXdaSnprdjY2azhwNHVLSmdUUG5HRTJ1UFJIUnctOA?oc=5",
-      "published": "Wed, 16 Dec 2026 21:19:01 GMT"
+      "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5\" target=\"_blank\">US Stocks Soar on Exuberance Around AI Trade: Markets Wrap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
+      "published": "Thu, 17 Dec 2026 19:51:16 GMT"
     },
     {
-      "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds - CNBC",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE85QmZ5UG5odVdWMHRzb2c4SEJJYXdBRVJoazhpZWtYcmpmLXFHS2pmTm56TExBWW82YzIzZ3lwVHpseFVINktRYXlZWHZ6SjA0LU9ZeXhIdnV6RHZiU2h5dDFUSUYwTEpwYU5uZmo2WmdDSmhjaUx3?oc=5\" target=\"_blank\">Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85QmZ5UG5odVdWMHRzb2c4SEJJYXdBRVJoazhpZWtYcmpmLXFHS2pmTm56TExBWW82YzIzZ3lwVHpseFVINktRYXlZWHZ6SjA0LU9ZeXhIdnV6RHZiU2h5dDFUSUYwTEpwYU5uZmo2WmdDSmhjaUx3?oc=5",
-      "published": "Wed, 16 Dec 2026 21:14:00 GMT"
+      "title": "Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up - Reuters",
+      "description": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5\" target=\"_blank\">Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font></li><li><a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ2QzTldta08wc0otTzRycWpta0VYRlBtZmJjWllyQTdsdGpTa1IwR19tZ0s0TkhBLTZaX0xFejRsWnhLci1hNEFqTlNFYTlWSU1tY0lLeVdNa2ZXSjczdW9OMnR1VFFWUEZONV9XQXlkWldob1pTbFYwREx6MWg5N05HWmZrS3VsZVZVcXZ5eHRHSS01SEl3V3V5V3A4aDVpVGJDQUZiNWJ0aFJNQThNRG53?oc=5\" target=\"_blank\">Dow jumps over 920 points as tech, Nvidia rally heats up</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Honolulu Star-Advertiser</font></li><li><a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5\" target=\"_blank\">Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font></li></ol>",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+      "published": "Thu, 17 Dec 2026 20:24:06 GMT"
     },
     {
-      "title": "US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap - Bloomberg",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5\" target=\"_blank\">US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-      "published": "Tue, 15 Dec 2026 22:06:31 GMT"
+      "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally - Financial Times",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNamhNbmVfVEtkcmhBNEhZRkdSLTc1YndDOVhDSW40RTZnUlV0THQxSWdCZlQwYTlVa0VsNXNJSjk1S2w5V2MwVFg1SEdKVElYbVZhQWVNNThia19QM0VJd2YwTXE0N01lX0I3Um9UU2daOFAtZTl3aENwZEJ4Qkt2aW42M2Q?oc=5\" target=\"_blank\">Nasdaq soars as traders pivot back into AI stocks in late-year rally</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamhNbmVfVEtkcmhBNEhZRkdSLTc1YndDOVhDSW40RTZnUlV0THQxSWdCZlQwYTlVa0VsNXNJSjk1S2w5V2MwVFg1SEdKVElYbVZhQWVNNThia19QM0VJd2YwTXE0N01lX0I3Um9UU2daOFAtZTl3aENwZEJ4Qkt2aW42M2Q?oc=5",
+      "published": "Thu, 17 Dec 2026 15:51:34 GMT"
     },
     {
-      "title": "Dow and Nasdaq have erased their 2026 gains - BBC",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFdk1jTzh0LWk2TWxMRzdEbnJydkp6UHV0OWtLbGRsSDViT2hrVld4akxhdnFCaGV0cFZBZFpoRExkd3AzMXNYTTVCYkNhUmdzLWtMS2psTDI?oc=5\" target=\"_blank\">Dow and Nasdaq have erased their 2026 gains</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFdk1jTzh0LWk2TWxMRzdEbnJydkp6UHV0OWtLbGRsSDViT2hrVld4akxhdnFCaGV0cFZBZFpoRExkd3AzMXNYTTVCYkNhUmdzLWtMS2psTDI?oc=5",
-      "published": "Wed, 16 Dec 2026 16:11:00 GMT"
+      "title": "Here Are My Top 10 Stocks to Buy Before 2027 Arrives - The Motley Fool",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXFXOVNnQ0V6MU56bUNmYUg4U0xvVUhldV9WMHhMdnQ0cDhKcW96ZHJ2ZnRjbWpTbHZUTmlKcUo2QjdIc1NkdVNEdENXNERwOWoxQzBxcnB3ZkVNUFlkS04tTlZOOE11UjhMZ1FmN0J0RUozWnBTX1lBM0k0dVFsdHF4S3Jtc1ZOVlF2NFJyeW9ZZWhVTUtsU1cxWQ?oc=5\" target=\"_blank\">Here Are My Top 10 Stocks to Buy Before 2027 Arrives</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXFXOVNnQ0V6MU56bUNmYUg4U0xvVUhldV9WMHhMdnQ0cDhKcW96ZHJ2ZnRjbWpTbHZUTmlKcUo2QjdIc1NkdVNEdENXNERwOWoxQzBxcnB3ZkVNUFlkS04tTlZOOE11UjhMZ1FmN0J0RUozWnBTX1lBM0k0dVFsdHF4S3Jtc1ZOVlF2NFJyeW9ZZWhVTUtsU1cxWQ?oc=5",
+      "published": "Thu, 17 Dec 2026 18:00:02 GMT"
     },
     {
-      "title": "Stock Market Today: Dow, Nasdaq Rebounding As Nvidia Turns Up; Bitcoin, Crypto Names Drop (Live Coverage) - Investor's Business Daily",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzZ0c19mdy1RLU1kZ1NVUV9fUUFnN2xuMzlzRjVmcDVNT3EwUHNmN1hnRzZKejZxa0ozelZDbVl2Nzl5YnJtaWxMMmoxX3JGV002Q0hrVHZ5RU56QXJ3aWhMMEw3cDBDZ3k1QUhYb2dKdTVHeFBWMFd2UkVELXVGVjl1d09NQkVSb21MTVVhQWc5UjNXSDIwZnV2Z29WZHkzcEwtamx6Z2lGWVZLN2tkeQ?oc=5\" target=\"_blank\">Stock Market Today: Dow, Nasdaq Rebounding As Nvidia Turns Up; Bitcoin, Crypto Names Drop (Live Coverage)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investor's Business Daily</font>",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzZ0c19mdy1RLU1kZ1NVUV9fUUFnN2xuMzlzRjVmcDVNT3EwUHNmN1hnRzZKejZxa0ozelZDbVl2Nzl5YnJtaWxMMmoxX3JGV002Q0hrVHZ5RU56QXJ3aWhMMEw3cDBDZ3k1QUhYb2dKdTVHeFBWMFd2UkVELXVGVjl1d09NQkVSb21MTVVhQWc5UjNXSDIwZnV2Z29WZHkzcEwtamx6Z2lGWVZLN2tkeQ?oc=5",
-      "published": "Wed, 16 Dec 2026 18:48:00 GMT"
+      "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China - NBC News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5\" target=\"_blank\">Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC News</font>",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5",
+      "published": "Thu, 17 Dec 2026 21:31:22 GMT"
     },
     {
-      "title": "Micron Technology Stock Is Surging Wednesday: What's Going On? - Benzinga",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlN3akpHX2xZak1EZVJPNWNqa2k1RlBubkxFcGR4Z1lSVlNjV2lDVXcyVUg5OFpSTURXMmlOYWhtSmpzN2hhRTNnSFluSk90LUdpRnJDSmZPZ2ZITXZpU2ZTaXk2Vno1LTlIWE5lNkNVb010THNVcHVOVUdXa0toWnVzdmNkWnJvRWxjR004Q1BtdHloLXZCTDNPMnpnNnJPWGRLcVNQMGw3cE9wNWtCTlFB?oc=5\" target=\"_blank\">Micron Technology Stock Is Surging Wednesday: What's Going On?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Benzinga</font>",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlN3akpHX2xZak1EZVJPNWNqa2k1RlBubkxFcGR4Z1lSVlNjV2lDVXcyVUg5OFpSTURXMmlOYWhtSmpzN2hhRTNnSFluSk90LUdpRnJDSmZPZ2ZITXZpU2ZTaXk2Vno1LTlIWE5lNkNVb010THNVcHVOVUdXa0toWnVzdmNkWnJvRWxjR004Q1BtdHloLXZCTDNPMnpnNnJPWGRLcVNQMGw3cE9wNWtCTlFB?oc=5",
-      "published": "Wed, 16 Dec 2026 13:12:41 GMT"
+      "title": "S&P 500 soars over 3%, Nasdaq jumps more than 4% on resurgent AI trade - Investing.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHA1T0w0el9aMms0WDVPOHFTSWNzVlZmajdfLVVXUmVjZnlkS19tUUpZeU1hNDNCUmJwcC1SVHozb0VkUHNpUlM4UVJwZWh4c1ZVQVBmTnItTVJjazhhR3loSzdQbDR5U2xZcGJHTVBXR1pxbWNkZFdwTmdTQ3RhR0RWVDZkZXFCZ2kyS3VYa0gyUENVM3BjYkFGWGhUUlhuSHVLS3NhUTQyTGstV3pNTnYyYlg?oc=5\" target=\"_blank\">S&P 500 soars over 3%, Nasdaq jumps more than 4% on resurgent AI trade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHA1T0w0el9aMms0WDVPOHFTSWNzVlZmajdfLVVXUmVjZnlkS19tUUpZeU1hNDNCUmJwcC1SVHozb0VkUHNpUlM4UVJwZWh4c1ZVQVBmTnItTVJjazhhR3loSzdQbDR5U2xZcGJHTVBXR1pxbWNkZFdwTmdTQ3RhR0RWVDZkZXFCZ2kyS3VYa0gyUENVM3BjYkFGWGhUUlhuSHVLS3NhUTQyTGstV3pNTnYyYlg?oc=5",
+      "published": "Thu, 17 Dec 2026 00:17:13 GMT"
+    },
+    {
+      "title": "U.S. Stocks Surge into the Close as Nasdaq Rises Nearly 1,000 Points - TipRanks",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOajNUaUR6eGR2V2ZSVjNxTVJkZEUteTJzZlNxOXBSVzhuc29HdWpWMHFQeUp4S3VLN1g1ZXE1TnEwQXBaY1AtQXhaRDBNWWUtOGxhcG1yZl9zdjdTXy1UN3ZKNTJXcV9ZMjNvUmRCTkN4eExJb1B4VWY1cUsybWFOUmZyVXdIU3ZGRW9EWk4wQkE4Vl9DRFgxNE1yRl8?oc=5\" target=\"_blank\">U.S. Stocks Surge into the Close as Nasdaq Rises Nearly 1,000 Points</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TipRanks</font>",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOajNUaUR6eGR2V2ZSVjNxTVJkZEUteTJzZlNxOXBSVzhuc29HdWpWMHFQeUp4S3VLN1g1ZXE1TnEwQXBaY1AtQXhaRDBNWWUtOGxhcG1yZl9zdjdTXy1UN3ZKNTJXcV9ZMjNvUmRCTkN4eExJb1B4VWY1cUsybWFOUmZyVXdIU3ZGRW9EWk4wQkE4Vl9DRFgxNE1yRl8?oc=5",
+      "published": "Thu, 17 Dec 2026 21:05:36 GMT"
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUFZZ0NOX05sbW94NzYzSFRKeXkycml4bjFCcVVhMEc4TkdfZ2JrSXd4czNKdXNIWVBwOVZZVTQ5YlZMRVJVSXRIQTBsdVIwbi1sWGdHUEQxTHJ6RGIySERvM3BkOERJbnlpOFZBbzlnUFpqamt1OTYzYzB4UGRHZkk0YzFQaVZRLThaTS1JSmh1Z244blg4OEQyYnB3UDF1elBrcXh2TjlDZktPWkhSY25BUlBQN3c?oc=5\" target=\"_blank\">Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">24/7 Wall St.</font>",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUFZZ0NOX05sbW94NzYzSFRKeXkycml4bjFCcVVhMEc4TkdfZ2JrSXd4czNKdXNIWVBwOVZZVTQ5YlZMRVJVSXRIQTBsdVIwbi1sWGdHUEQxTHJ6RGIySERvM3BkOERJbnlpOFZBbzlnUFpqamt1OTYzYzB4UGRHZkk0YzFQaVZRLThaTS1JSmh1Z244blg4OEQyYnB3UDF1elBrcXh2TjlDZktPWkhSY25BUlBQN3c?oc=5",
+      "published": "Thu, 17 Dec 2026 14:23:00 GMT"
+    },
+    {
+      "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally - The Detroit News",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEtJZDdPc3pOYVJDaHRDNFFSV0ljUkh6VjNHNDlBcUVMa0NGeVpPMVNqaWRydWxDZjJYbkFyMmppS0h6ZE9DS3Y2b3U2UE5nWFVHMWlDckxKc3NuRlR6eHpFdWFFVWo4T0l6ZDAwU2hDYnRSSlUyV2VvZHJrSkVuT0xpNlRrTjVWVlRGemY4QnVwZnpELUhPT1V2SDdrRXA0d09kRVZ4YU9DdEp1UF83el9VZXlhdzY5NWZYUDN4RVk0dVJRb2dfVGt6aFZUb3ZuaXc?oc=5\" target=\"_blank\">Stocks surge, Nasdaq jumps about 4% as tech powers rally</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Detroit News</font>",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEtJZDdPc3pOYVJDaHRDNFFSV0ljUkh6VjNHNDlBcUVMa0NGeVpPMVNqaWRydWxDZjJYbkFyMmppS0h6ZE9DS3Y2b3U2UE5nWFVHMWlDckxKc3NuRlR6eHpFdWFFVWo4T0l6ZDAwU2hDYnRSSlUyV2VvZHJrSkVuT0xpNlRrTjVWVlRGemY4QnVwZnpELUhPT1V2SDdrRXA0d09kRVZ4YU9DdEp1UF83el9VZXlhdzY5NWZYUDN4RVk0dVJRb2dfVGt6aFZUb3ZuaXc?oc=5",
+      "published": "Thu, 17 Dec 2026 21:13:00 GMT"
+    },
+    {
+      "title": "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPdGlDREtHX01rVGNxSGM2UlctZFJhQ1FWUkdnQ0lqcVkyb190QVRPc3VFRVF4cnowb1Q4Q2JtQmp6NEw2ZzV5OTNCUVRzS2h3OHhKWjN2bTN6RDVDUHlodEFtbVk2TmYxX0k3N2lwbXZxWHAyMnp1TGM0OW5qSWZxTnV0SjFuQ3BQSEFIV2UtcGNaUk1JM0trRTFfWjVrT19VSHRWN21oVVJPZWRleThhbW50T2YtMFBMOG9iX0ZxdWJOOWtraDVFRThRTDFRZ9IB1gFBVV95cUxQWnRxNFhDRGh6c2xtYVh5cW5tMmtoaWx5R3I1bV84Y0ZUT1pITk9Td2kzTXZNZE4tazRfYlk3WmVldG5iWXJGMEg4M2lRU0ZxTl9ib0tFcjZBNVI5YVB3b2h4RnE3czAwbHlVNlh4ODZudDMySXlxX0Z5OUVLN0FHaUdYQWJzWWQtT3ltbGdyNjEzbzZhVDNYRWh1TnZfVWwtVWdOVUVPM3ZJTHd5YUZpWDU1TXhDSS1MdTFaTURBMDJvaEZTOFh2ZFdJVGtwanZ3Y0pKRHRn?oc=5\" target=\"_blank\">Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NDTV Profit</font>",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdGlDREtHX01rVGNxSGM2UlctZFJhQ1FWUkdnQ0lqcVkyb190QVRPc3VFRVF4cnowb1Q4Q2JtQmp6NEw2ZzV5OTNCUVRzS2h3OHhKWjN2bTN6RDVDUHlodEFtbVk2TmYxX0k3N2lwbXZxWHAyMnp1TGM0OW5qSWZxTnV0SjFuQ3BQSEFIV2UtcGNaUk1JM0trRTFfWjVrT19VSHRWN21oVVJPZWRleThhbW50T2YtMFBMOG9iX0ZxdWJOOWtraDVFRThRTDFRZ9IB1gFBVV95cUxQWnRxNFhDRGh6c2xtYVh5cW5tMmtoaWx5R3I1bV84Y0ZUT1pITk9Td2kzTXZNZE4tazRfYlk3WmVldG5iWXJGMEg4M2lRU0ZxTl9ib0tFcjZBNVI5YVB3b2h4RnE3czAwbHlVNlh4ODZudDMySXlxX0Z5OUVLN0FHaUdYQWJzWWQtT3ltbGdyNjEzbzZhVDNYRWh1TnZfVWwtVWdOVUVPM3ZJTHd5YUZpWDU1TXhDSS1MdTFaTURBMDJvaEZTOFh2ZFdJVGtwanZ3Y0pKRHRn?oc=5",
+      "published": "Thu, 17 Dec 2026 15:57:36 GMT"
+    },
+    {
+      "title": "Stocks Edge Higher on Tech Stock Strength - Barchart.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQYmI2dlBUR2VjS0dURjBXbm43X3lCOVpyZEJnRGE1b1RkSExSTmF3TzZjQ3Z2cVR4Zkt3UGphTVRBdkRpZVBHMzVlR1gzQjRGZTk0a2hfbkgzU3B4OW1FaVFXLVdRM25NSGZzNE9zNVI2bU5vVUtMRWlUcUsxQmd2QkZXMzU0UEhUX0hZbGFB?oc=5\" target=\"_blank\">Stocks Edge Higher on Tech Stock Strength</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barchart.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYmI2dlBUR2VjS0dURjBXbm43X3lCOVpyZEJnRGE1b1RkSExSTmF3TzZjQ3Z2cVR4Zkt3UGphTVRBdkRpZVBHMzVlR1gzQjRGZTk0a2hfbkgzU3B4OW1FaVFXLVdRM25NSGZzNE9zNVI2bU5vVUtMRWlUcUsxQmd2QkZXMzU0UEhUX0hZbGFB?oc=5",
+      "published": "Wed, 16 Dec 2026 16:15:37 GMT"
+    },
+    {
+      "title": "Nasdaq Adds 342 Points in Tech Stock Relief Rally: Stock Market Today - Kiplinger",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOcDBDdnEyTS0yNUlfWVdrb0N6NXNVYUVsS2FmcC1UWVNNUU9nQXc1NDVuTkNEU1UwUWZpekdoODdzMmRLaDlyOFhialZkZko3b1RpMVJQM1VIZldoemhOUlY1d21MSV82X1Z1bjZ6dEtPTGpla1dGZ01vX05JUEJXeWpRVlpuc0UzS3A4U0k3dFlCV1cxQ25UbEstTGJvSVpET0tnaVAycFc2UFZUNjNfdg?oc=5\" target=\"_blank\">Nasdaq Adds 342 Points in Tech Stock Relief Rally: Stock Market Today</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kiplinger</font>",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcDBDdnEyTS0yNUlfWVdrb0N6NXNVYUVsS2FmcC1UWVNNUU9nQXc1NDVuTkNEU1UwUWZpekdoODdzMmRLaDlyOFhialZkZko3b1RpMVJQM1VIZldoemhOUlY1d21MSV82X1Z1bjZ6dEtPTGpla1dGZ01vX05JUEJXeWpRVlpuc0UzS3A4U0k3dFlCV1cxQ25UbEstTGJvSVpET0tnaVAycFc2UFZUNjNfdg?oc=5",
+      "published": "Wed, 16 Dec 2026 21:11:52 GMT"
     },
     {
       "title": "Stocks End Lower as Chip Stocks Crumble - Nasdaq",
@@ -57,58 +93,52 @@
       "published": "Tue, 15 Dec 2026 19:26:00 GMT"
     },
     {
-      "title": "Nasdaq 100 Rallies; Apple, Micron Announce $8.5 Billion Deal - TipRanks",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNWg4V0I5dnZtTzNuc0syVUZlOEpTRnNMUzE3QjEtUU5GTmRjNzU0UTlBaE5XS2lmbXlpYUxfcS1iUkNvdDY0SU14YTh5TDV6Q2dTc3JkcmxqcmcxUGZuTnBvUGNjS0tKVWwtaHNWWTZDVVRHZGdhZVFlU05wRjJfTlJEMFlZRUla?oc=5\" target=\"_blank\">Nasdaq 100 Rallies; Apple, Micron Announce $8.5 Billion Deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TipRanks</font>",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNWg4V0I5dnZtTzNuc0syVUZlOEpTRnNMUzE3QjEtUU5GTmRjNzU0UTlBaE5XS2lmbXlpYUxfcS1iUkNvdDY0SU14YTh5TDV6Q2dTc3JkcmxqcmcxUGZuTnBvUGNjS0tKVWwtaHNWWTZDVVRHZGdhZVFlU05wRjJfTlJEMFlZRUla?oc=5",
-      "published": "Wed, 16 Dec 2026 17:28:25 GMT"
+      "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings - The Motley Fool",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbEtjR0FuWmtjNG5nellLUTFseFdpTUZlTWtPOFpHdURpVUw4ZHhmdUJCQWNFX2dIMjRqWnFCUXVZREZINFdwR2tKYkZjLURYcDRhM29fM19pZDdJa20zTHdtaGI5ZWFQMmVUR1BhdWc5RjNsNWpPRmItVkp3M0U0dmQxUWF3MEZIOFcxc2lCdnE2Y3U3cDV4S2g2bUZxdFY3V0xVeVJ6Tkd5YnVDZ0c4bG9fU1F4NlA3ZDJsRU5yU2QzM3l2ZEdaWHg3N2JYeUhpVnhaRWozNjZiY2pGakFFTzlYdTM?oc=5\" target=\"_blank\">Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbEtjR0FuWmtjNG5nellLUTFseFdpTUZlTWtPOFpHdURpVUw4ZHhmdUJCQWNFX2dIMjRqWnFCUXVZREZINFdwR2tKYkZjLURYcDRhM29fM19pZDdJa20zTHdtaGI5ZWFQMmVUR1BhdWc5RjNsNWpPRmItVkp3M0U0dmQxUWF3MEZIOFcxc2lCdnE2Y3U3cDV4S2g2bUZxdFY3V0xVeVJ6Tkd5YnVDZ0c4bG9fU1F4NlA3ZDJsRU5yU2QzM3l2ZEdaWHg3N2JYeUhpVnhaRWozNjZiY2pGakFFTzlYdTM?oc=5",
+      "published": "Thu, 17 Dec 2026 21:46:54 GMT"
     },
     {
-      "title": "US stocks rally, powered by tech shares - Reuters",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5\" target=\"_blank\">US stocks rally, powered by tech shares</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
-      "published": "Wed, 16 Dec 2026 21:25:21 GMT"
+      "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5\" target=\"_blank\">Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+      "published": "Thu, 17 Dec 2026 21:07:03 GMT"
     },
     {
-      "title": "Stocks Edge Higher on Tech Stock Strength - Nasdaq",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBlaFFoejluYWtyYi02djdDbTFqdlMzaHg1ZldJaTlNbEVQd3QyZFEycnB4U2RCUXF4OWpLeUJFQmc0MkkwUnNHWF9YeU16VzFXaS1aNC1jM3ZpNXVDeG9QdG5xMG5BckJOelZhWVdhRDBDaU5YMklpRXZ3?oc=5\" target=\"_blank\">Stocks Edge Higher on Tech Stock Strength</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlaFFoejluYWtyYi02djdDbTFqdlMzaHg1ZldJaTlNbEVQd3QyZFEycnB4U2RCUXF4OWpLeUJFQmc0MkkwUnNHWF9YeU16VzFXaS1aNC1jM3ZpNXVDeG9QdG5xMG5BckJOelZhWVdhRDBDaU5YMklpRXZ3?oc=5",
-      "published": "Wed, 16 Dec 2026 21:21:00 GMT"
+      "title": "Why Howard Lutnick is testifying to US Congress about Nvidia – 5 key takeaways - South China Morning Post",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ2NXV1VMOGJ4ZTVFOWhZNnpiZHEycXd3WS1XN25oT1doaDdzdHFIaDN4SnA3QVdTcUNLZkxRUWRuMWdWcEwtQ1lvcm9oelZvbUlxd1p1ZVpvUk5lOTFVb3dJWTdySmRxNVpHMTNTaGE0NkIzeWctaldyUEF6MURLZFByYXQwNU5uMUZHYXZXNnVlbk8yUXowRnZwcl9XdUFvM3FRT08yaUZib3dYWExQcmJmcHBsbGpGZnk2MGpXT0VxZjlfcTlF?oc=5\" target=\"_blank\">Why Howard Lutnick is testifying to US Congress about Nvidia – 5 key takeaways</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ2NXV1VMOGJ4ZTVFOWhZNnpiZHEycXd3WS1XN25oT1doaDdzdHFIaDN4SnA3QVdTcUNLZkxRUWRuMWdWcEwtQ1lvcm9oelZvbUlxd1p1ZVpvUk5lOTFVb3dJWTdySmRxNVpHMTNTaGE0NkIzeWctaldyUEF6MURLZFByYXQwNU5uMUZHYXZXNnVlbk8yUXowRnZwcl9XdUFvM3FRT08yaUZib3dYWExQcmJmcHBsbGpGZnk2MGpXT0VxZjlfcTlF?oc=5",
+      "published": "Thu, 17 Dec 2026 21:25:12 GMT"
     },
     {
-      "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Boston Herald",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE14dno3WkZmRjNEMjYyUnl6b1lUSHBxUGJ5MlB0YnNGNUpjcmlvZ3pldV9CZDFteW1kZmZLY21lSDYxcC1zdno0Q2FzeFVqYnZfMjc2bzAtQkN4ZWNpcW5tZlloV0xmY2t0SElFOUt6RWRBTjY2SUVOcEp3?oc=5\" target=\"_blank\">Wall Street rallies to its best day in weeks as AI chip stocks lead the way</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Boston Herald</font>",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14dno3WkZmRjNEMjYyUnl6b1lUSHBxUGJ5MlB0YnNGNUpjcmlvZ3pldV9CZDFteW1kZmZLY21lSDYxcC1zdno0Q2FzeFVqYnZfMjc2bzAtQkN4ZWNpcW5tZlloV0xmY2t0SElFOUt6RWRBTjY2SUVOcEp3?oc=5",
-      "published": "Wed, 16 Dec 2026 17:14:46 GMT"
+      "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded - CNN",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5\" target=\"_blank\">Nvidia’s stock plunge: How the Jensen Huang scandal unfolded</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5",
+      "published": "Thu, 17 Dec 2026 09:22:45 GMT"
     },
     {
-      "title": "Nasdaq rises +1.5% as U.S. stocks rebounds on renewed tech trade (SP500) - Seeking Alpha",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPMnBzZVBwYTZlMDdFRGdfYlFjeDltdloyTUF0aFU2M182LXhSSzJZSE9YeVpyU05PRFlOOXU5VTMzc2l0OU40Y29rSjNpN2lraS11V0lJaW9zU2l4X21rS1Z0cmxlS1Y1SzlKYXVMWkV6cmVRTVBSYzNtZ2F5U1hKSXZsd3FJU2JDWEtNWjBRdi1KekFvQTFfWFYwbHpsUQ?oc=5\" target=\"_blank\">Nasdaq rises +1.5% as U.S. stocks rebounds on renewed tech trade (SP500)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnBzZVBwYTZlMDdFRGdfYlFjeDltdloyTUF0aFU2M182LXhSSzJZSE9YeVpyU05PRFlOOXU5VTMzc2l0OU40Y29rSjNpN2lraS11V0lJaW9zU2l4X21rS1Z0cmxlS1Y1SzlKYXVMWkV6cmVRTVBSYzNtZ2F5U1hKSXZsd3FJU2JDWEtNWjBRdi1KekFvQTFfWFYwbHpsUQ?oc=5",
-      "published": "Wed, 16 Dec 2026 21:02:51 GMT"
+      "title": "Stock Market Today: Dow, Nasdaq Jump on Tech Optimism — Live Updates - WSJ",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ18wbzVZYkFvZGltTjN0eTRoMTlrclFwNVpIbUQ3SU5CcGkyeFM5MjA4ajgwYzRTX0J1YmVxNGM2RGd4ajllaVVyT2pSbmNLNnUxSHlMTGZtYnlVS2Vyb1hQVkRYT3Jia0xpckdGcDZObW54RVItRERBYzY0T3NCeUgxU19pNzA?oc=5\" target=\"_blank\">Stock Market Today: Dow, Nasdaq Jump on Tech Optimism — Live Updates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ18wbzVZYkFvZGltTjN0eTRoMTlrclFwNVpIbUQ3SU5CcGkyeFM5MjA4ajgwYzRTX0J1YmVxNGM2RGd4ajllaVVyT2pSbmNLNnUxSHlMTGZtYnlVS2Vyb1hQVkRYT3Jia0xpckdGcDZObW54RVItRERBYzY0T3NCeUgxU19pNzA?oc=5",
+      "published": "Thu, 17 Dec 2026 21:49:00 GMT"
     },
     {
-      "title": "US stocks rally, powered by tech shares - Yahoo Finance",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEQzR19LWDJER3ljZUV5MG1lYnZxOHRFZDZhaUQtRGJyVDlncDIxeWVFZWhLX29xTTdUUy1KdUFuLW9oQndCSjJqRm55NmtST1lzVm5ZUUgxM1Vxb3Y1R29ONlRaWDlLMzVTTVduOGZ3OHRtbUNULXdJVVFRUmFMSFRNaGdJRGxPcVBNb09KOGRzYTA?oc=5\" target=\"_blank\">US stocks rally, powered by tech shares</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEQzR19LWDJER3ljZUV5MG1lYnZxOHRFZDZhaUQtRGJyVDlncDIxeWVFZWhLX29xTTdUUy1KdUFuLW9oQndCSjJqRm55NmtST1lzVm5ZUUgxM1Vxb3Y1R29ONlRaWDlLMzVTTVduOGZ3OHRtbUNULXdJVVFRUmFMSFRNaGdJRGxPcVBNb09KOGRzYTA?oc=5",
-      "published": "Wed, 16 Dec 2026 21:24:23 GMT"
+      "title": "Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5\" target=\"_blank\">Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investopedia</font>",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5",
+      "published": "Thu, 17 Dec 2026 21:51:44 GMT"
     },
     {
-      "title": "Nvidia Faces New York Probe as Lutnick Prepares to Testify - Bloomberg",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3FqWDZnMmFDVk5Kb3pyUS1INThJbWx3RWN2eEdkYXpGNGZFY0tUdFUtSncyVEZwLWlrSXAzbEtHRk95bkZxdlBKVmMtbkxseFNHdVNYYmdsYTAzbllBR0RIazNMRXJ3QjVQVHVacktvcTZpajFjTzF1UWJYLTFwSlQ3NURWWHRvMEdtbXdOaVR6RW90eUgzUEV3NkhhQzZ1NkJWX1BCVW84RkpmYXh0WUpR?oc=5\" target=\"_blank\">Nvidia Faces New York Probe as Lutnick Prepares to Testify</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3FqWDZnMmFDVk5Kb3pyUS1INThJbWx3RWN2eEdkYXpGNGZFY0tUdFUtSncyVEZwLWlrSXAzbEtHRk95bkZxdlBKVmMtbkxseFNHdVNYYmdsYTAzbllBR0RIazNMRXJ3QjVQVHVacktvcTZpajFjTzF1UWJYLTFwSlQ3NURWWHRvMEdtbXdOaVR6RW90eUgzUEV3NkhhQzZ1NkJWX1BCVW84RkpmYXh0WUpR?oc=5",
-      "published": "Wed, 16 Dec 2026 21:34:57 GMT"
+      "title": "Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more - CNBC",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmNlSU9adFNwcUJmOHhINkp3Vlo3YVJsdG8xUmJlODhuNkxrYktibjNVQlhlbi12MVpmeVUwMUY2cGpqZTIzekNjbnRUXzFpc1ktdmliN1NIQkR1MVFsRURFNHFSaGNMWFJQdTZRZU9RRjZSZ0laTHpNTFdrWHluUTRIcFLSAYoBQVVfeXFMT1lYalRZWk8xUkVzZ2RlOGpnWEdEcnd5a1EwNnJIcnVFWDhvbjFZcUNYZ1hsVEVHdWxNOTY1VFJ2NVlZbFdDeTNHV19wZWlqN2M5WjNhZ05Fc2JMbTZZeUdDM1d1dm9IWDJfQV8zWEFFQjlPNnFrbGtmMmc4UE12N3Z0Z2RQZE14ZkFB?oc=5\" target=\"_blank\">Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmNlSU9adFNwcUJmOHhINkp3Vlo3YVJsdG8xUmJlODhuNkxrYktibjNVQlhlbi12MVpmeVUwMUY2cGpqZTIzekNjbnRUXzFpc1ktdmliN1NIQkR1MVFsRURFNHFSaGNMWFJQdTZRZU9RRjZSZ0laTHpNTFdrWHluUTRIcFLSAYoBQVVfeXFMT1lYalRZWk8xUkVzZ2RlOGpnWEdEcnd5a1EwNnJIcnVFWDhvbjFZcUNYZ1hsVEVHdWxNOTY1VFJ2NVlZbFdDeTNHV19wZWlqN2M5WjNhZ05Fc2JMbTZZeUdDM1d1dm9IWDJfQV8zWEFFQjlPNnFrbGtmMmc4UE12N3Z0Z2RQZE14ZkFB?oc=5",
+      "published": "Thu, 17 Dec 2026 21:59:00 GMT"
     },
     {
-      "title": "U.S. Stocks Rise After Tech Deals Ease AI Fears - WSJ",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQZkJfUnZOM1Y1YUR4bkt1aVJManRwYnM1YTl6clNsZXd3aGVJNmhqdFl0M2pDRGpHWWVXemJxbTlrcnRkMHhIMFR5bnZtb3NRWmRoZTZaamRYaWFnQkFZTDdJTHVOS2kxc0tnTlFkSjhzU0dnR2Z5dFR1QVBvTXFlUDNjbzdGWDV0Vkl6bmVhdHJJalZl?oc=5\" target=\"_blank\">U.S. Stocks Rise After Tech Deals Ease AI Fears</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZkJfUnZOM1Y1YUR4bkt1aVJManRwYnM1YTl6clNsZXd3aGVJNmhqdFl0M2pDRGpHWWVXemJxbTlrcnRkMHhIMFR5bnZtb3NRWmRoZTZaamRYaWFnQkFZTDdJTHVOS2kxc0tnTlFkSjhzU0dnR2Z5dFR1QVBvTXFlUDNjbzdGWDV0Vkl6bmVhdHJJalZl?oc=5",
-      "published": "Wed, 16 Dec 2026 21:23:00 GMT"
-    },
-    {
-      "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - The Motley Fool",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRlB5ejVkRE5SZE1NQVlTRmlBb1ZvUkJrMTFHNmdBdTJtb3lVTGt5MkZaa2w4LTZmMVNwRGNLenpua0VFX24zRFVhTlhtU2JMMjV3QXJ0VVY1ZmJVeGxLNDA0RHhmTmtpS1FGVDlJUDNzYzE1Q1RvWUdnaEhYR2hRMHFWMWZDSEhDNWxsek1KbkF3WV8zNjkxd2N6d3JaX3pTN1VrVzBUZThqc2I4M2dhMWZ4NldPcmNyemp3T0ZYRlpFelVzMnB0dU16S1UxTXlRR1F2XzRsVk0xNktuZkV3?oc=5\" target=\"_blank\">Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRlB5ejVkRE5SZE1NQVlTRmlBb1ZvUkJrMTFHNmdBdTJtb3lVTGt5MkZaa2w4LTZmMVNwRGNLenpua0VFX24zRFVhTlhtU2JMMjV3QXJ0VVY1ZmJVeGxLNDA0RHhmTmtpS1FGVDlJUDNzYzE1Q1RvWUdnaEhYR2hRMHFWMWZDSEhDNWxsek1KbkF3WV8zNjkxd2N6d3JaX3pTN1VrVzBUZThqc2I4M2dhMWZ4NldPcmNyemp3T0ZYRlpFelVzMnB0dU16S1UxTXlRR1F2XzRsVk0xNktuZkV3?oc=5",
-      "published": "Wed, 16 Dec 2026 22:00:36 GMT"
+      "title": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks - Barron's",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlVzOWFETnRleDVMWm1hVEQ4MVV6YWFveG5xczdhYkZGT3k0UWlYR2gyUkJUOWRpclE4WElTSmMwcnVVdGJrR0RJUjBxUlpRVDVXZVlEUS05cjc5eThheXBqcVA5TmlLMGdCYjgxRGN4NE5MdGpuM21BdlZzVXd4UWFEWnlPNHlGbUY4cDZqbw?oc=5\" target=\"_blank\">Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlVzOWFETnRleDVMWm1hVEQ4MVV6YWFveG5xczdhYkZGT3k0UWlYR2gyUkJUOWRpclE4WElTSmMwcnVVdGJrR0RJUjBxUlpRVDVXZVlEUS05cjc5eThheXBqcVA5TmlLMGdCYjgxRGN4NE5MdGpuM21BdlZzVXd4UWFEWnlPNHlGbUY4cDZqbw?oc=5",
+      "published": "Thu, 17 Dec 2026 10:45:00 GMT"
     },
     {
       "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
@@ -117,64 +147,28 @@
       "published": "Wed, 16 Dec 2026 21:05:16 GMT"
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher - Yahoo Finance",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnNkWTl3M1B1elZVUU43d0lPSjE1YkJxNHJna2NpZjBoeDNqYk9VZmx0bFRSaU8xdy1BTExMWWpjY2RHUWJVSDgwVDRzTzZEdExLdnhpZlE1VUdvWDFBS1RFTVdCQUJWd3pnY21VaU5rbVJob0ZHRnhObENNYUFha0hlR2JVVUpYTnFzOXhST2Z4aVhiemtXbm9tTldpVzFRc0N5YmZVakpWQ29GUkdHcWpvYlI0c3NGZXMtZzBkYzg1LS03ZGp4VmFseGRSeUFCVms3aw?oc=5\" target=\"_blank\">Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnNkWTl3M1B1elZVUU43d0lPSjE1YkJxNHJna2NpZjBoeDNqYk9VZmx0bFRSaU8xdy1BTExMWWpjY2RHUWJVSDgwVDRzTzZEdExLdnhpZlE1VUdvWDFBS1RFTVdCQUJWd3pnY21VaU5rbVJob0ZHRnhObENNYUFha0hlR2JVVUpYTnFzOXhST2Z4aVhiemtXbm9tTldpVzFRc0N5YmZVakpWQ29GUkdHcWpvYlI0c3NGZXMtZzBkYzg1LS03ZGp4VmFseGRSeUFCVms3aw?oc=5",
-      "published": "Wed, 16 Dec 2026 21:03:17 GMT"
+      "title": "US chip stocks surge today as Nvidia, AMD and Micron rally. Why Bank of America warns of another 15% drop - The Economic Times",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgJBVV95cUxOS25XMGgxRDFhdERLX0RmRlYzTnRvS1o0OVIyVVlaVGF3MDBWbGlWUWlTLUw2SWhPSll3bnc4WU1QMHdZSlRtaWtVSEg0ZllBaGxEeFhNUUVKYllXYTlEYlpZQWFUNUN0MWlXUkdhTTMtQW01RFg0dGdTeHBEZVBhZkZsRDRTTjdiQ3pBZXp4RmxhSGdnT3M4MVRWZmFWN0RuWXpDQ0ZOYUhqQXluOUE0MWpqN2Rid0lXQ3NXSjQwM1ZIVDE0d0VNQnFPQ2tHTkRwTldjSWNLcFdQOXctU2VQd0hfNUktMzNYRVpSd1BvZ3hnb3M5NXp5OUZUU3dDQWZJYXI5aTdqb2JOSDNLZy1CQmUzbFJiZ9IBmwJBVV95cUxOb3RPZG9qcklwSFQzQ0lCczUtVklMNUtCV1hSUlJlYzN5ZThmSVFBM1p3c0huU1ZKNEVIbWFSaGc5XzVFZHdueGc3LVJpenVMVS13dU1UZkVnVkN3UFZoXzlqRHVyWFBzN1RDMUNLQmU0LXVLdjRwaFZGTXRGV1pNbmljaXBTN09Kekg4aXVQOHFIdmJZd2ZINlpKT1NNMVVYbFJ1Y2NZYjAtaGdhZE9GWkY1N1VJQk9Hb0pzMGt4ajVJVmZXVl9FWldGQW80Q1hvU1pXYUhSUDNpMjVEVzVET2dNNHhDc1hHOTQ3b2xfYmhUMU5HaVRNMGRFVE1pWGRsdzhxeXBXNXhfZHhuYlVicXBWc1FLano5Um1N?oc=5\" target=\"_blank\">US chip stocks surge today as Nvidia, AMD and Micron rally. Why Bank of America warns of another 15% drop</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Economic Times</font>",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOS25XMGgxRDFhdERLX0RmRlYzTnRvS1o0OVIyVVlaVGF3MDBWbGlWUWlTLUw2SWhPSll3bnc4WU1QMHdZSlRtaWtVSEg0ZllBaGxEeFhNUUVKYllXYTlEYlpZQWFUNUN0MWlXUkdhTTMtQW01RFg0dGdTeHBEZVBhZkZsRDRTTjdiQ3pBZXp4RmxhSGdnT3M4MVRWZmFWN0RuWXpDQ0ZOYUhqQXluOUE0MWpqN2Rid0lXQ3NXSjQwM1ZIVDE0d0VNQnFPQ2tHTkRwTldjSWNLcFdQOXctU2VQd0hfNUktMzNYRVpSd1BvZ3hnb3M5NXp5OUZUU3dDQWZJYXI5aTdqb2JOSDNLZy1CQmUzbFJiZ9IBmwJBVV95cUxOb3RPZG9qcklwSFQzQ0lCczUtVklMNUtCV1hSUlJlYzN5ZThmSVFBM1p3c0huU1ZKNEVIbWFSaGc5XzVFZHdueGc3LVJpenVMVS13dU1UZkVnVkN3UFZoXzlqRHVyWFBzN1RDMUNLQmU0LXVLdjRwaFZGTXRGV1pNbmljaXBTN09Kekg4aXVQOHFIdmJZd2ZINlpKT1NNMVVYbFJ1Y2NZYjAtaGdhZE9GWkY1N1VJQk9Hb0pzMGt4ajVJVmZXVl9FWldGQW80Q1hvU1pXYUhSUDNpMjVEVzVET2dNNHhDc1hHOTQ3b2xfYmhUMU5HaVRNMGRFVE1pWGRsdzhxeXBXNXhfZHhuYlVicXBWc1FLano5Um1N?oc=5",
+      "published": "Thu, 17 Dec 2026 15:38:45 GMT"
     },
     {
-      "title": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade - Bloomberg",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVE4WGJUY0Z4bFQ5NlF3TkExSUZ4VnRhdVp3bHE5SGNULUFUV3VVRjNHSVdtQkZyZWpEV1pJTkh1WEJTZExMZEtSa1BSazhZWlZ5cUl6LUVFeENvaUNmZ1NBcHFybGs4NDZBQmhqLVBJbEV0bTZEdjBvSTZlQUE2OVczNS0tOUtjLXVTckRXaUhsa3ZUVkdMcW8zSjNWbFpRc1JWLS1wQnA2LThpQ21QVg?oc=5\" target=\"_blank\">US Stock Futures Climb as Anthropic Rally Energizes AI Trade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVE4WGJUY0Z4bFQ5NlF3TkExSUZ4VnRhdVp3bHE5SGNULUFUV3VVRjNHSVdtQkZyZWpEV1pJTkh1WEJTZExMZEtSa1BSazhZWlZ5cUl6LUVFeENvaUNmZ1NBcHFybGs4NDZBQmhqLVBJbEV0bTZEdjBvSTZlQUE2OVczNS0tOUtjLXVTckRXaUhsa3ZUVkdMcW8zSjNWbFpRc1JWLS1wQnA2LThpQ21QVg?oc=5",
-      "published": "Wed, 16 Dec 2026 20:07:24 GMT"
+      "title": "US Chip Stocks Rally as Nvidia, AMD and Intel Jump on China Sales Hopes and Semiconductor Index Gains - Kotak Neo",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUlc4YWcyVUE3cDhqc05ranZqZWx6bkJHemFqUkZXZjVFdVdCYUZLNGFsYlBHcnVLN0lKZ1BiRUQ0YjduX09jNTk1ekpqZ3ZEblF4cklxSUczV0FNSzVWWWNZNlZyeWx6cF8zcV9ZZXpRRjc3dTVzSDg1T2dLeTRFejdYZWxQaGc3M2dRZ0tET2IteE9BRHpZcmpwR0tmdmhQaW5fTEljb0Fxckx1MUNIZ2ZJUzhycFlhT2NqTW92YVBQSVIzc1FpWXVXanlQQlZ5cmJjTkFpVm43NHBNaGdZ?oc=5\" target=\"_blank\">US Chip Stocks Rally as Nvidia, AMD and Intel Jump on China Sales Hopes and Semiconductor Index Gains</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kotak Neo</font>",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUlc4YWcyVUE3cDhqc05ranZqZWx6bkJHemFqUkZXZjVFdVdCYUZLNGFsYlBHcnVLN0lKZ1BiRUQ0YjduX09jNTk1ekpqZ3ZEblF4cklxSUczV0FNSzVWWWNZNlZyeWx6cF8zcV9ZZXpRRjc3dTVzSDg1T2dLeTRFejdYZWxQaGc3M2dRZ0tET2IteE9BRHpZcmpwR0tmdmhQaW5fTEljb0Fxckx1MUNIZ2ZJUzhycFlhT2NqTW92YVBQSVIzc1FpWXVXanlQQlZ5cmJjTkFpVm43NHBNaGdZ?oc=5",
+      "published": "Thu, 17 Dec 2026 15:36:42 GMT"
     },
     {
-      "title": "Opinion | Howard Lutnick, Why Did You Fail America? - The New York Times",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWJSOG5EMXNRckhsMHFQRS1RTFdOSjZkdEJTV2I2OFl4V3A0eUFHY1RKVVVmbXY4OF9OSWttUF9oWEVReGx6VDdBcXVJczEwX2lPX3RJS0VRX0V2U3pfVDFWMU1mT3FLNS1EX2Z5NUZzTWhtNjd5RU9BbW10c1N3WU9uTQ?oc=5\" target=\"_blank\">Opinion | Howard Lutnick, Why Did You Fail America?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWJSOG5EMXNRckhsMHFQRS1RTFdOSjZkdEJTV2I2OFl4V3A0eUFHY1RKVVVmbXY4OF9OSWttUF9oWEVReGx6VDdBcXVJczEwX2lPX3RJS0VRX0V2U3pfVDFWMU1mT3FLNS1EX2Z5NUZzTWhtNjd5RU9BbW10c1N3WU9uTQ?oc=5",
-      "published": "Wed, 16 Dec 2026 10:05:50 GMT"
+      "title": "US stocks rally, powered by tech shares - Reuters",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5\" target=\"_blank\">US stocks rally, powered by tech shares</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+      "published": "Wed, 16 Dec 2026 11:03:00 GMT"
     },
     {
-      "title": "Stock Market Today: S&P 500, Nasdaq Jump After Two Days of Big Losses as AI Stocks Soar; Nvidia and AMD Lead Chip Sector Rally - Investopedia",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOeE90MDJvS2R1NkdJaHlXX25zbzhSeU1jYmVNNjJONk5ESm9jSTl1NXpYdmtxa0pxdFVvbnJjQVpHb0stOF9ibDlfV0J2MHJPcTgwd25zcWpvVldWTDBIUExLZlhxQVZRWnRqX0hndUhfdHNtZ21ONFMzS0h1RnNlVmhZOHNVZ1Z3YkczNEJuYldxbGxkZkxPZDVWQ3VXMFZYUXc?oc=5\" target=\"_blank\">Stock Market Today: S&P 500, Nasdaq Jump After Two Days of Big Losses as AI Stocks Soar; Nvidia and AMD Lead Chip Sector Rally</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investopedia</font>",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeE90MDJvS2R1NkdJaHlXX25zbzhSeU1jYmVNNjJONk5ESm9jSTl1NXpYdmtxa0pxdFVvbnJjQVpHb0stOF9ibDlfV0J2MHJPcTgwd25zcWpvVldWTDBIUExLZlhxQVZRWnRqX0hndUhfdHNtZ21ONFMzS0h1RnNlVmhZOHNVZ1Z3YkczNEJuYldxbGxkZkxPZDVWQ3VXMFZYUXc?oc=5",
-      "published": "Wed, 16 Dec 2026 21:29:50 GMT"
-    },
-    {
-      "title": "Rival firms look to take bites from Nvidia's market share - BBC",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZUpuSXp2ZHFKSGw0MHZxNS1KV3JqNXFhRHFzYVhKLWRMbG5qM2pHaU4yT2JfbGtuOTd1a1F0OVZPZEpuanJxVzc1cFpnUDN3eTd1SHFiX1huOWM?oc=5\" target=\"_blank\">Rival firms look to take bites from Nvidia's market share</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZUpuSXp2ZHFKSGw0MHZxNS1KV3JqNXFhRHFzYVhKLWRMbG5qM2pHaU4yT2JfbGtuOTd1a1F0OVZPZEpuanJxVzc1cFpnUDN3eTd1SHFiX1huOWM?oc=5",
-      "published": "Tue, 15 Dec 2026 00:03:13 GMT"
-    },
-    {
-      "title": "The Nvidia Saga’s Inconvenient Truth - Boston Review",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9lVUd5YlFEY2tkejlZZ2ZLOFBjLWxKMzhROXlIaDFEcmRDWS1hNFM1aGlHY1lCWU1vM0lpNVp6Sl9Bd092bjl2NkZaU2JVNUpoOXMwZlRRLVJVSnh5bDJNVXc0d0J0R2xKbXFhOTFjRjNqR1h3bU9jUVpkMmstXzg?oc=5\" target=\"_blank\">The Nvidia Saga’s Inconvenient Truth</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Boston Review</font>",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lVUd5YlFEY2tkejlZZ2ZLOFBjLWxKMzhROXlIaDFEcmRDWS1hNFM1aGlHY1lCWU1vM0lpNVp6Sl9Bd092bjl2NkZaU2JVNUpoOXMwZlRRLVJVSnh5bDJNVXc0d0J0R2xKbXFhOTFjRjNqR1h3bU9jUVpkMmstXzg?oc=5",
-      "published": "Wed, 16 Dec 2026 14:50:10 GMT"
-    },
-    {
-      "title": "Wall Street gains ground as influential tech stocks lead the market past a turbulent start - AP News",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5\" target=\"_blank\">Wall Street gains ground as influential tech stocks lead the market past a turbulent start</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
-      "published": "Wed, 16 Dec 2026 18:34:00 GMT"
-    },
-    {
-      "title": "3 AI Chip Stocks Retail Investors Are Watching After Nvidia Regulatory Pressure - Simply Wall St",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYW40MmRqTkVHbVBEb1lmSjZDa3M5QXBONkxqOXVuby1LRXhDX1oydVpjQ0NiaUZUNFJUYzdvdmJZUHZkY1NjSG9rUkpheVN0anhmSU1ZZllfc0pxTTQ5X0ZranhtWVVPaksxQTEtRHQwU0tGaE05UUg4amRCVXV4eG0xUWU4VkU4d3lHbWlNZUVkZTZ0aE14bTZmUkFvemZDaWw2b1hsdEF0a3ltaTQ4Y2pKV3RmWXZId245R2JodVU1OWFoX3J4R2RieVNlZWpqZC00SHZmWWdvd9IB3wFBVV95cUxPTmNyVFdOekFNOWlfUFZwQWw0dXprY3VfT01MWUoxNFMxTGxBZWI3UVJEckZxWU0zcWxpQ1VCeTY4dGM0Uk8wcFVhU2ZGekJ6eER5Y0ItSkIxM1pHeFpXTjI2clRPYUNwUkYwTjhBdlhoQWpUcGJsSTJJd0UwcEQtcmw1UEhOTEljSDByRGdjZkNiUFdlX21pSTlOVnlBRDU4U0g3VVBKY0pOT09lbXdEZVpqLWtHaHFkb0ZKRk5rZnlWeHdaeHVZZjkwbVJmUUpjTzRKT1ZKdzl3aUZqMnBv?oc=5\" target=\"_blank\">3 AI Chip Stocks Retail Investors Are Watching After Nvidia Regulatory Pressure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Simply Wall St</font>",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYW40MmRqTkVHbVBEb1lmSjZDa3M5QXBONkxqOXVuby1LRXhDX1oydVpjQ0NiaUZUNFJUYzdvdmJZUHZkY1NjSG9rUkpheVN0anhmSU1ZZllfc0pxTTQ5X0ZranhtWVVPaksxQTEtRHQwU0tGaE05UUg4amRCVXV4eG0xUWU4VkU4d3lHbWlNZUVkZTZ0aE14bTZmUkFvemZDaWw2b1hsdEF0a3ltaTQ4Y2pKV3RmWXZId245R2JodVU1OWFoX3J4R2RieVNlZWpqZC00SHZmWWdvd9IB3wFBVV95cUxPTmNyVFdOekFNOWlfUFZwQWw0dXprY3VfT01MWUoxNFMxTGxBZWI3UVJEckZxWU0zcWxpQ1VCeTY4dGM0Uk8wcFVhU2ZGekJ6eER5Y0ItSkIxM1pHeFpXTjI2clRPYUNwUkYwTjhBdlhoQWpUcGJsSTJJd0UwcEQtcmw1UEhOTEljSDByRGdjZkNiUFdlX21pSTlOVnlBRDU4U0g3VVBKY0pOT09lbXdEZVpqLWtHaHFkb0ZKRk5rZnlWeHdaeHVZZjkwbVJmUUpjTzRKT1ZKdzl3aUZqMnBv?oc=5",
-      "published": "Wed, 16 Dec 2026 20:11:54 GMT"
-    },
-    {
-      "title": "Why Are AI Chip Stocks Rising Today? Nvidia, AMD and Broadcom Rally on US-China Chip Cooperation Hopes - Stocks Down Under",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE4zZHBXRFVUMDRqeVRDYzNSYktremZ0VGJSVVpPQUp1S1dDb3FVa0pDQ0pON1RndWRaYmVNRnhSbDBPcENFUFlWdTBVQmtNQmVVZi1UV3RJRnRLUDNXUmdfejJJb1cxcGJRUm14WXZSUUZvZw?oc=5\" target=\"_blank\">Why Are AI Chip Stocks Rising Today? Nvidia, AMD and Broadcom Rally on US-China Chip Cooperation Hopes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stocks Down Under</font>",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zZHBXRFVUMDRqeVRDYzNSYktremZ0VGJSVVpPQUp1S1dDb3FVa0pDQ0pON1RndWRaYmVNRnhSbDBPcENFUFlWdTBVQmtNQmVVZi1UV3RJRnRLUDNXUmdfejJJb1cxcGJRUm14WXZSUUZvZw?oc=5",
-      "published": "Wed, 16 Dec 2026 18:44:46 GMT"
-    },
-    {
-      "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Motley Fool",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5\" target=\"_blank\">Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5",
-      "published": "Tue, 15 Dec 2026 18:15:01 GMT"
+      "title": "US stocks rally for second day as AI optimism lifts tech shares - Chosunbiz",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ2hJdkNjbG9kcFVvRmp3MWRCc0FJSklkUS1wVkxDcmRmT1FaYmVCci13dzNBQS04ZmJQaEdGb0RQc2xYZVI3am1vMzE3ZHZYSWVXMkZDUHdsS3BjZ0lPUjQwLUxtR3djSHlBdWhIMmVyN0RVM1NYNWJMNy1NZVV3Q0RlbnZnbFBa0gGcAUFVX3lxTE1oSWpmdjRjSlZQYWJCWHdaZ3BWRWRQMF9CME9LZElGbFpSTmtQM1YtLTFFdFBvbHVqM1BhaGFtVjdMQTBnXzlPVWtPaFhSRVFlSUJvTm9LRDRHZHdGaS0wYWUtTkFqQU1FYS1oZzkwN1dTalpwOUJET3ZwR2hDZlBkLVJxaW1qNUlRRmUybXRFeG04LU5jNy10bE8wUg?oc=5\" target=\"_blank\">US stocks rally for second day as AI optimism lifts tech shares</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chosunbiz</font>",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ2hJdkNjbG9kcFVvRmp3MWRCc0FJSklkUS1wVkxDcmRmT1FaYmVCci13dzNBQS04ZmJQaEdGb0RQc2xYZVI3am1vMzE3ZHZYSWVXMkZDUHdsS3BjZ0lPUjQwLUxtR3djSHlBdWhIMmVyN0RVM1NYNWJMNy1NZVV3Q0RlbnZnbFBa0gGcAUFVX3lxTE1oSWpmdjRjSlZQYWJCWHdaZ3BWRWRQMF9CME9LZElGbFpSTmtQM1YtLTFFdFBvbHVqM1BhaGFtVjdMQTBnXzlPVWtPaFhSRVFlSUJvTm9LRDRHZHdGaS0wYWUtTkFqQU1FYS1oZzkwN1dTalpwOUJET3ZwR2hDZlBkLVJxaW1qNUlRRmUybXRFeG04LU5jNy10bE8wUg?oc=5",
+      "published": "Thu, 17 Dec 2026 21:31:00 GMT"
     },
     {
       "title": "Don't Abandon the Tech Space in 2027: Consider These ETFs - TradingView",
@@ -195,8 +189,8 @@
       "published": "Mon, 26 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "Europe’s Earnings Growth to Rival US for the First Time in Years - Bloomberg",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNREsxTXlkaXVmSXpCZEtfTTJxUkdwRDZRYWlfc2JNRjBTRGZjWEttOUJkLU52dWdoUlVtVFpSSHIxNnd4X1lvcUMySFlJZ2VqQ0hOZDhIWUV1T0VrWXhqRVJXZ3IyWTJmQ1dmYnh4Z0JHSXFHM2RBQWp6dURLWUl2eTJWR1lmS3FCWURnUElpVUFPdlZidG9VLTB5a3JzYzFPdzRMQ1RweTJNWVUtMnVEdkVJLWxNUQ?oc=5\" target=\"_blank\">Europe’s Earnings Growth to Rival US for the First Time in Years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+      "title": "Europe’s Earnings Growth to Rival US for the First Time in Years - Bloomberg.com",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNREsxTXlkaXVmSXpCZEtfTTJxUkdwRDZRYWlfc2JNRjBTRGZjWEttOUJkLU52dWdoUlVtVFpSSHIxNnd4X1lvcUMySFlJZ2VqQ0hOZDhIWUV1T0VrWXhqRVJXZ3IyWTJmQ1dmYnh4Z0JHSXFHM2RBQWp6dURLWUl2eTJWR1lmS3FCWURnUElpVUFPdlZidG9VLTB5a3JzYzFPdzRMQ1RweTJNWVUtMnVEdkVJLWxNUQ?oc=5\" target=\"_blank\">Europe’s Earnings Growth to Rival US for the First Time in Years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNREsxTXlkaXVmSXpCZEtfTTJxUkdwRDZRYWlfc2JNRjBTRGZjWEttOUJkLU52dWdoUlVtVFpSSHIxNnd4X1lvcUMySFlJZ2VqQ0hOZDhIWUV1T0VrWXhqRVJXZ3IyWTJmQ1dmYnh4Z0JHSXFHM2RBQWp6dURLWUl2eTJWR1lmS3FCWURnUElpVUFPdlZidG9VLTB5a3JzYzFPdzRMQ1RweTJNWVUtMnVEdkVJLWxNUQ?oc=5",
       "published": "Thu, 29 Oct 2026 07:00:00 GMT"
     },
@@ -207,22 +201,34 @@
       "published": "Mon, 20 Jul 2026 07:00:00 GMT"
     },
     {
-      "title": "Weekly Signal | QQQ Tests Support Ahead of Big Tech Earnings and the Fed - Moomoo",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTlGNXdVeUZfM3NQNVpKU3JsTWZ6bXlWUldidENsUWJ4bEZIN3MxdmFhRFZiV3lLOG1jZGNqVl9oYmFNQ3RTWXRvTHRjX04wckd4ZV9raHhpU2l5SUpQUkl5a0xZemh5eUszR1pkRnE1QmhYeldxWHBRVzFpN3VJbm5WTDJTNXBiZWNTX0doSXZKeDF6eGU1bXM5SmVXUmJCTlBwN2M5TFl6MlNsY1dBMg?oc=5\" target=\"_blank\">Weekly Signal | QQQ Tests Support Ahead of Big Tech Earnings and the Fed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Moomoo</font>",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTlGNXdVeUZfM3NQNVpKU3JsTWZ6bXlWUldidENsUWJ4bEZIN3MxdmFhRFZiV3lLOG1jZGNqVl9oYmFNQ3RTWXRvTHRjX04wckd4ZV9raHhpU2l5SUpQUkl5a0xZemh5eUszR1pkRnE1QmhYeldxWHBRVzFpN3VJbm5WTDJTNXBiZWNTX0doSXZKeDF6eGU1bXM5SmVXUmJCTlBwN2M5TFl6MlNsY1dBMg?oc=5",
-      "published": "Sun, 25 Oct 2026 07:00:00 GMT"
-    },
-    {
       "title": "CIO Weekly - Earnings season: Solid earnings growth broadens out - Coutts",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQNkRuZC1DX21IeHFpNzV0TGJUVHNwWkMtQVRDdHpFMXNOWklhUWZWQzJ5b25qMVRMQ2JYRUxRUTNvcmo0NElVdTY2OGVFUzVvc2dHZG1SeEhNbExrd3JJU3RnM1ZzSUtQSjNaSF90UTM4ZjlidDQ5dXQ4N2J2WXYxUHdPYUM3WE9DN2dnbEhpWG80N0U0RDlEVTR0SmViZw?oc=5\" target=\"_blank\">CIO Weekly - Earnings season: Solid earnings growth broadens out</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coutts</font>",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNkRuZC1DX21IeHFpNzV0TGJUVHNwWkMtQVRDdHpFMXNOWklhUWZWQzJ5b25qMVRMQ2JYRUxRUTNvcmo0NElVdTY2OGVFUzVvc2dHZG1SeEhNbExrd3JJU3RnM1ZzSUtQSjNaSF90UTM4ZjlidDQ5dXQ4N2J2WXYxUHdPYUM3WE9DN2dnbEhpWG80N0U0RDlEVTR0SmViZw?oc=5",
       "published": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
+      "title": "Weekly Signal | QQQ Tests Support Ahead of Big Tech Earnings and the Fed - Moomoo",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTlGNXdVeUZfM3NQNVpKU3JsTWZ6bXlWUldidENsUWJ4bEZIN3MxdmFhRFZiV3lLOG1jZGNqVl9oYmFNQ3RTWXRvTHRjX04wckd4ZV9raHhpU2l5SUpQUkl5a0xZemh5eUszR1pkRnE1QmhYeldxWHBRVzFpN3VJbm5WTDJTNXBiZWNTX0doSXZKeDF6eGU1bXM5SmVXUmJCTlBwN2M5TFl6MlNsY1dBMg?oc=5\" target=\"_blank\">Weekly Signal | QQQ Tests Support Ahead of Big Tech Earnings and the Fed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Moomoo</font>",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTlGNXdVeUZfM3NQNVpKU3JsTWZ6bXlWUldidENsUWJ4bEZIN3MxdmFhRFZiV3lLOG1jZGNqVl9oYmFNQ3RTWXRvTHRjX04wckd4ZV9raHhpU2l5SUpQUkl5a0xZemh5eUszR1pkRnE1QmhYeldxWHBRVzFpN3VJbm5WTDJTNXBiZWNTX0doSXZKeDF6eGU1bXM5SmVXUmJCTlBwN2M5TFl6MlNsY1dBMg?oc=5",
+      "published": "Sun, 25 Oct 2026 07:00:00 GMT"
+    },
+    {
       "title": "Amazon Stock And Other Mega Cap Tech Names For The AI Infrastructure Reset - Yahoo Finance",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOaEhjVXJENnpnTTZfVHB1djE1alJfcElWMFZ1RE56UzFBVE50bVduclh5cnpTaEMwTWszajI5enF0dXBjYnlNWG5TakNIZTdNcGdLbWpMV0hjVXF6MUJHTk5iMkhkNGhyWXIyYmIzYmVhV19BTUhXR21JYnR2Tl9veVlwX3VsSW5kRl9KaVZwSEFTbUtEY2c?oc=5\" target=\"_blank\">Amazon Stock And Other Mega Cap Tech Names For The AI Infrastructure Reset</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaEhjVXJENnpnTTZfVHB1djE1alJfcElWMFZ1RE56UzFBVE50bVduclh5cnpTaEMwTWszajI5enF0dXBjYnlNWG5TakNIZTdNcGdLbWpMV0hjVXF6MUJHTk5iMkhkNGhyWXIyYmIzYmVhV19BTUhXR21JYnR2Tl9veVlwX3VsSW5kRl9KaVZwSEFTbUtEY2c?oc=5",
       "published": "Fri, 23 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "3 US Tech Stocks Tied To AI Earnings Growth Investors Should Watch - Simply Wall St",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNSUphMnl6bXJ5M2w1ZWFxeU8wdXFkVUJQNWdSUGVqSHJpTDFMR0RDNVIyQnBaZnRwZ2w4TEdfZmRQRkJ3UmRoRE1DUXdqTUtqSGl4dURLR1ZvSUZ1dGlDWVpUdjU1X2FCSkUtYjZhY2lKQkxrNE81RFNjakJrMWpEbWwtWEgzMGEzZ2phMkV1NUpjYXJWdFAxV1ZqN3BmVEtBNlZJRW4wbmpyR2tFSnpGaTU2TjRXUnc4Nl91U1dIT1ZQV19ZLTN1aUZ30gHPAUFVX3lxTE56WEhhTU1EaVFWaXBVeHQ5dlhLdUV2c2dqUElsVndfbjR2RXBlQy1RMnZDLTBqYlBUUnQ1OEs4SEd2QmZVdW5lZGlQRHpBSmVBbjZkZVl0Y1Q2T0RybkhGaVJPU1FWM2ktYnFxTFlOMW5mb0RxSU1VRHlvMmZmZTNBeUNZOXBJekRBS3J4ZmhOcllKdnd6YmNUZFFRZWdfNExGSnZReVRXUmhRX2RnbllTQlMzTmJqQVdRRlZfT1FQdjJUa3d4QzVvUmlQS3dHTQ?oc=5\" target=\"_blank\">3 US Tech Stocks Tied To AI Earnings Growth Investors Should Watch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Simply Wall St</font>",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSUphMnl6bXJ5M2w1ZWFxeU8wdXFkVUJQNWdSUGVqSHJpTDFMR0RDNVIyQnBaZnRwZ2w4TEdfZmRQRkJ3UmRoRE1DUXdqTUtqSGl4dURLR1ZvSUZ1dGlDWVpUdjU1X2FCSkUtYjZhY2lKQkxrNE81RFNjakJrMWpEbWwtWEgzMGEzZ2phMkV1NUpjYXJWdFAxV1ZqN3BmVEtBNlZJRW4wbmpyR2tFSnpGaTU2TjRXUnc4Nl91U1dIT1ZQV19ZLTN1aUZ30gHPAUFVX3lxTE56WEhhTU1EaVFWaXBVeHQ5dlhLdUV2c2dqUElsVndfbjR2RXBlQy1RMnZDLTBqYlBUUnQ1OEs4SEd2QmZVdW5lZGlQRHpBSmVBbjZkZVl0Y1Q2T0RybkhGaVJPU1FWM2ktYnFxTFlOMW5mb0RxSU1VRHlvMmZmZTNBeUNZOXBJekRBS3J4ZmhOcllKdnd6YmNUZFFRZWdfNExGSnZReVRXUmhRX2RnbllTQlMzTmJqQVdRRlZfT1FQdjJUa3d4QzVvUmlQS3dHTQ?oc=5",
+      "published": "Thu, 05 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Tech Weekly: Mega-cap Earnings Dominate Narrow Trading Week - Investing News Network",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE15S1VOeWllRGE3MHN6eDU5SmwtS2tJSjJSbFVaNC1idkRwbWJzVV9mT29nbVJOQjJSR2xfRDN0cWpQZlBfLWZ0eWItNm5KSlAzQUlGQVA3ZGJYeXhwWDc4SndaR0FrRG8tS3RfNmNWVkRHeDEtcGc?oc=5\" target=\"_blank\">Tech Weekly: Mega-cap Earnings Dominate Narrow Trading Week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing News Network</font>",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15S1VOeWllRGE3MHN6eDU5SmwtS2tJSjJSbFVaNC1idkRwbWJzVV9mT29nbVJOQjJSR2xfRDN0cWpQZlBfLWZ0eWItNm5KSlAzQUlGQVA3ZGJYeXhwWDc4SndaR0FrRG8tS3RfNmNWVkRHeDEtcGc?oc=5",
+      "published": "Fri, 30 Jan 2026 08:00:00 GMT"
     },
     {
       "title": "UBS flags 3 tests for the AI trade as Meta kicks off mega-cap tech earnings - investingLive",
@@ -241,18 +247,6 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQVzhPdncxeFotT3UydzFYZU9kTjZYeEd6OEY3ZldmU2NQZFk5dkpzd3VXaUoxTGRFNjFMQ0RhX3RiZDgwV3JJeWpDdFB6N0xBbk1MQ0FCYWZNaVBNUDJoS0NEeG5jVmdtLWFvYUl0Z2JOc2I5RFZHdm80YjdIcmRLWUtuOHNGQQ?oc=5\" target=\"_blank\">Goldman’s Tony Pasquariello: Can Mega Cap Tech Stay Duration Resistant?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Dark Side Of The Boom</font>",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVzhPdncxeFotT3UydzFYZU9kTjZYeEd6OEY3ZldmU2NQZFk5dkpzd3VXaUoxTGRFNjFMQ0RhX3RiZDgwV3JJeWpDdFB6N0xBbk1MQ0FCYWZNaVBNUDJoS0NEeG5jVmdtLWFvYUl0Z2JOc2I5RFZHdm80YjdIcmRLWUtuOHNGQQ?oc=5",
       "published": "Mon, 05 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Tech Weekly: Mega-cap Earnings Dominate Narrow Trading Week - Investing News Network",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE15S1VOeWllRGE3MHN6eDU5SmwtS2tJSjJSbFVaNC1idkRwbWJzVV9mT29nbVJOQjJSR2xfRDN0cWpQZlBfLWZ0eWItNm5KSlAzQUlGQVA3ZGJYeXhwWDc4SndaR0FrRG8tS3RfNmNWVkRHeDEtcGc?oc=5\" target=\"_blank\">Tech Weekly: Mega-cap Earnings Dominate Narrow Trading Week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing News Network</font>",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15S1VOeWllRGE3MHN6eDU5SmwtS2tJSjJSbFVaNC1idkRwbWJzVV9mT29nbVJOQjJSR2xfRDN0cWpQZlBfLWZ0eWItNm5KSlAzQUlGQVA3ZGJYeXhwWDc4SndaR0FrRG8tS3RfNmNWVkRHeDEtcGc?oc=5",
-      "published": "Fri, 30 Jan 2026 08:00:00 GMT"
-    },
-    {
-      "title": "3 US Tech Stocks Tied To AI Earnings Growth Investors Should Watch - Simply Wall St",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNSUphMnl6bXJ5M2w1ZWFxeU8wdXFkVUJQNWdSUGVqSHJpTDFMR0RDNVIyQnBaZnRwZ2w4TEdfZmRQRkJ3UmRoRE1DUXdqTUtqSGl4dURLR1ZvSUZ1dGlDWVpUdjU1X2FCSkUtYjZhY2lKQkxrNE81RFNjakJrMWpEbWwtWEgzMGEzZ2phMkV1NUpjYXJWdFAxV1ZqN3BmVEtBNlZJRW4wbmpyR2tFSnpGaTU2TjRXUnc4Nl91U1dIT1ZQV19ZLTN1aUZ30gHPAUFVX3lxTE56WEhhTU1EaVFWaXBVeHQ5dlhLdUV2c2dqUElsVndfbjR2RXBlQy1RMnZDLTBqYlBUUnQ1OEs4SEd2QmZVdW5lZGlQRHpBSmVBbjZkZVl0Y1Q2T0RybkhGaVJPU1FWM2ktYnFxTFlOMW5mb0RxSU1VRHlvMmZmZTNBeUNZOXBJekRBS3J4ZmhOcllKdnd6YmNUZFFRZWdfNExGSnZReVRXUmhRX2RnbllTQlMzTmJqQVdRRlZfT1FQdjJUa3d4QzVvUmlQS3dHTQ?oc=5\" target=\"_blank\">3 US Tech Stocks Tied To AI Earnings Growth Investors Should Watch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Simply Wall St</font>",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSUphMnl6bXJ5M2w1ZWFxeU8wdXFkVUJQNWdSUGVqSHJpTDFMR0RDNVIyQnBaZnRwZ2w4TEdfZmRQRkJ3UmRoRE1DUXdqTUtqSGl4dURLR1ZvSUZ1dGlDWVpUdjU1X2FCSkUtYjZhY2lKQkxrNE81RFNjakJrMWpEbWwtWEgzMGEzZ2phMkV1NUpjYXJWdFAxV1ZqN3BmVEtBNlZJRW4wbmpyR2tFSnpGaTU2TjRXUnc4Nl91U1dIT1ZQV19ZLTN1aUZ30gHPAUFVX3lxTE56WEhhTU1EaVFWaXBVeHQ5dlhLdUV2c2dqUElsVndfbjR2RXBlQy1RMnZDLTBqYlBUUnQ1OEs4SEd2QmZVdW5lZGlQRHpBSmVBbjZkZVl0Y1Q2T0RybkhGaVJPU1FWM2ktYnFxTFlOMW5mb0RxSU1VRHlvMmZmZTNBeUNZOXBJekRBS3J4ZmhOcllKdnd6YmNUZFFRZWdfNExGSnZReVRXUmhRX2RnbllTQlMzTmJqQVdRRlZfT1FQdjJUa3d4QzVvUmlQS3dHTQ?oc=5",
-      "published": "Thu, 05 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "Magnificent 7 results set to test broadening US stock market - Reuters",

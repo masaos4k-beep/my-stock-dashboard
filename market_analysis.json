@@ -1,23 +1,23 @@
 {
-  "report_date": "2026-12-17",
+  "report_date": "2026-12-18",
   "drivers": [
     {
-      "title": "ハイテク株が急反発し市場を牽引",
-      "detail": "12月中旬の急激な下落局面を経て、12月16日の米国市場ではハイテク株が反発した。AI関連株や半導体株が買い戻されたことで、NASDAQを中心に市場全体が上昇し、主要指数はここ数週間で最大の上昇率を記録した。",
-      "source_title": "U.S. Stocks Rise as Tech Bounces Back",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5"
+      "title": "AI関連銘柄への投資意欲再燃で株価急騰",
+      "detail": "AIブームへの期待が市場全体に広がり、テック銘柄を中心に買いが殺到。エヌビディア等の主要企業が力強い上昇を見せ、ハイテク株比率の高いNASDAQ指数を大きく押し上げる要因となりました。",
+      "source_title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5"
     },
     {
-      "title": "半導体株が米中協力の報で急伸",
-      "detail": "NVIDIAやマイクロン・テクノロジーなどの半導体銘柄が大幅に上昇した。中国側が、トランプ氏が半導体分野での協力に言及したとする報告を発表したことが、投資家心理を改善させ、チップセクターの強い買いを誘発した。",
-      "source_title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5"
+      "title": "NVIDIAの中国輸出に関する懸念が後退",
+      "detail": "ハワード・ラトニック氏が、エヌビディアのチップが中国へ直接流出している可能性は低いと発言したことを受け、市場の不透明感が払拭されました。これがテック株全体の時価総額上昇を後押ししました。",
+      "source_title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5"
     },
     {
-      "title": "大型テック企業の提携がAI懸念緩和",
-      "detail": "Appleとマイクロンによる85億ドル規模の取引発表などが好感された。AI需要に対する不透明感が投資家の重石となっていたが、主要企業の具体的な提携や前向きな材料が、AI関連銘柄への懸念を緩和させる結果となった。",
-      "source_title": "U.S. Stocks Rise After Tech Deals Ease AI Fears",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZkJfUnZOM1Y1YUR4bkt1aVJManRwYnM1YTl6clNsZXd3aGVJNmhqdFl0M2pDRGpHWWVXemJxbTlrcnRkMHhIMFR5bnZtb3NRWmRoZTZaamRYaWFnQkFZTDdJTHVOS2kxc0tnTlFkSjhzU0dnR2Z5dFR1QVBvTXFlUDNjbzdGWDV0Vkl6bmVhdHJJalZl?oc=5"
+      "title": "年末に向けたテック株主導のラリー加速",
+      "detail": "AI関連の楽観的な見通しが強まり、年末に向けてトレーダーがテック株へ回帰する動きが活発化しました。結果としてNASDAQは4%近く上昇し、市場全体のセンチメントを大きく改善させる結果となりました。",
+      "source_title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamhNbmVfVEtkcmhBNEhZRkdSLTc1YndDOVhDSW40RTZnUlV0THQxSWdCZlQwYTlVa0VsNXNJSjk1S2w5V2MwVFg1SEdKVElYbVZhQWVNNThia19QM0VJd2YwTXE0N01lX0I3Um9UU2daOFAtZTl3aENwZEJ4Qkt2aW42M2Q?oc=5"
     }
   ]
 }
