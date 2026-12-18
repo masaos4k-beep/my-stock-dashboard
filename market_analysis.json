@@ -1,23 +1,23 @@
 {
-  "report_date": "2026-12-18",
+  "report_date": "2026-12-19",
   "drivers": [
     {
-      "title": "AI関連銘柄への投資意欲再燃で株価急騰",
-      "detail": "AIブームへの期待が市場全体に広がり、テック銘柄を中心に買いが殺到。エヌビディア等の主要企業が力強い上昇を見せ、ハイテク株比率の高いNASDAQ指数を大きく押し上げる要因となりました。",
-      "source_title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5"
+      "title": "AI関連銘柄への投資回帰が鮮明化",
+      "detail": "12月中旬にかけて、市場参加者の間でAI関連株に対する物色が再燃しました。ハイテク株全般が押し目買いや見直し買いの対象となり、NASDAQをはじめとする主要指数の力強い上昇を牽引する材料となっています。",
+      "source_title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamhNbmVfVEtkcmhBNEhZRkdSLTc1YndDOVhDSW40RTZnUlV0THQxSWdCZlQwYTlVa0VsNXNJSjk1S2w5V2MwVFg1SEdKVElYbVZhQWVNNThia19QM0VJd2YwTXE0N01lX0I3Um9UU2daOFAtZTl3aENwZEJ4Qkt2aW42M2Q?oc=5"
     },
     {
-      "title": "NVIDIAの中国輸出に関する懸念が後退",
-      "detail": "ハワード・ラトニック氏が、エヌビディアのチップが中国へ直接流出している可能性は低いと発言したことを受け、市場の不透明感が払拭されました。これがテック株全体の時価総額上昇を後押ししました。",
+      "title": "NVIDIA巡る懸念後退で株価急伸",
+      "detail": "NVIDIA製チップの中国への直接供給疑惑に対し、当局者から可能性が低いとの見解が示されたことで市場の不安心理が和らぎました。これによりハイテク銘柄全体で時価総額が大きく押し上げられる結果となりました。",
       "source_title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
       "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5"
     },
     {
-      "title": "年末に向けたテック株主導のラリー加速",
-      "detail": "AI関連の楽観的な見通しが強まり、年末に向けてトレーダーがテック株へ回帰する動きが活発化しました。結果としてNASDAQは4%近く上昇し、市場全体のセンチメントを大きく改善させる結果となりました。",
-      "source_title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamhNbmVfVEtkcmhBNEhZRkdSLTc1YndDOVhDSW40RTZnUlV0THQxSWdCZlQwYTlVa0VsNXNJSjk1S2w5V2MwVFg1SEdKVElYbVZhQWVNNThia19QM0VJd2YwTXE0N01lX0I3Um9UU2daOFAtZTl3aENwZEJ4Qkt2aW42M2Q?oc=5"
+      "title": "AnthropicのNasdaq採用期待",
+      "detail": "AI開発企業AnthropicのNASDAQ 100指数への採用が近づいているとの期待感が高まり、同社株が大幅に上昇しました。AI分野の成長性に対する市場の関心を引き続き強く反映する動きとなっています。",
+      "source_title": "Anthropic gains 12% as Nasdaq 100 inclusion approaches (ANT) - Seeking Alpha",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckF6cGt3VTZlWXRZTmJiT1FqeUlWR3oyUGV0TkRWMjVNZGY0eV91SEVOekJoYnFYeUVWUkpxa1NONEpGTmJVNFNNNVBJQkEyRkk2cjdQU183eXppZjRpdE9BN3RUUkR2YXNUZUstWVBKS0ZKakRtR0RqYzVsV2NCNzRteE9WdVhZcUxvOEtPUEQxZERfZ1E?oc=5"
     }
   ]
 }
