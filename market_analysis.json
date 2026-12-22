@@ -1,23 +1,17 @@
 {
-  "report_date": "2026-12-22",
+  "report_date": "2026-12-23",
   "drivers": [
     {
-      "title": "米議会によるAI半導体輸出規制の強化",
-      "detail": "Nvidiaのスキャンダルを受けた動きとして、米議会はAI関連チップの輸出規制を強化する法案を可決した。この規制強化はハイテク・半導体セクターの先行きの不透明感を強め、市場の懸念材料となっている。",
-      "source_title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTdQNVFpM0dRaEE1WmZHNkt1cTN4V1R6ZFhLdWk2Y3NnVmN0V3hSdUkxS2FsXzFLY2V5V0pjN3N5anNONjI1dzgtaENUcFhuWmtFVXozd1JiRkRtVUwyUnFwbFExZ1Q0eC1LNUh3cWhmd3ZyY1VHaFJWQ0VrOEZnQVE1MlJTV0p2R2dzTEVUTjN2UFlVWjAyUFdreU8wR19zVzdGWXZXSGJvLWI3TFJfTDF30gG3AUFVX3lxTE9OdFhENy0yT3YzUHB6MmR3MzZmOE1fR243VGJxUVdNWHpWakNCOUlldTNmcVhNOUJmX2xObFNoNHZHQWxzSXV5UGh1ZUg3U2I2dmh5VXZDU2l3UkhJWGZKSUU0WVFKSkpuRHdkRVQzSTZXbnJnWXZnR3E1WnJLRk5FUkxPWWlOZnBOVFdsODdzbmtjT0xpVVNFdXpXWk45M0ZfMWtNYjhFZXpHX2JaUXRpemtQdFhfVQ?oc=5"
+      "title": "米半導体輸出規制強化でハイテク株が急落",
+      "detail": "米国議会による対中半導体輸出規制の強化法案可決を受け、NVIDIA等の半導体関連株が売られた。これがNASDAQ等のハイテク株全体を押し下げ、市場の年末ラリーへの期待が後退する結果となった。",
+      "source_title": "Nasdaq ends over 1% lower as new U.S. chip export curbs dent year-end rally hopes",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObXBvSDNNZWdFNmN4aldHWjBRb1d5V2V3XzVrRDdvSUVpb3E2NElxQnJtSWRwaU5nbWhETW5YaHBlYVpjeUJkbTlWYWo0OXVONDVCQjZyVTVYdDhjR2ktVm9OWnZrb0FMa3FlNFZJeUg3VGdZQzJpM3Z5Q2FfYUVMQ3dlYVBsS05FNk5EaEhIWUJLMTdVM1NlQWNwSW83TFpTbUszU1FHQ2JCUFRKUGR3dmpFR2hMVU9Bb19EVUdENmVITlNKYzAw?oc=5"
     },
     {
-      "title": "ハイテク株の反発とPCE統計への注目",
-      "detail": "ハイテク株の買い戻しが相場を押し上げる一方、投資家は今後発表される個人消費支出（PCE）価格指数などのインフレ指標を注視している。インフレ動向が金利政策に与える影響が焦点となっている。",
-      "source_title": "U.S. Stock Futures Climb on Tech Boost; PCE Inflation Data Awaited",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVB4OTljWFc5MVpGZE54NkVuVEwzeTNfZl9VbTRPMXRSdjJzc0E1QU9ZN2trZkViNGItaGFtVk0zUS1KdWdIM1I1YU4tNDlCLXNUc3Z2XzJrWk93U2ROVVJOcFJqRm41WTZRSk8zeVdodDJKZmYzRzJ4S0JCb3ZscXJfTEM5YlFPR2pmVnRzOHRkczJsdnVsTXR6bWNoaGJkUHNITUVndWVRMkhx?oc=5"
-    },
-    {
-      "title": "Anthropic株の急落が市場を抑制",
-      "detail": "Nasdaq 100指数への採用後にAnthropicの株価が11%急落し、AI関連銘柄への慎重な見方を強めている。市場全体は上昇基調を維持しているものの、AI銘柄に対する根強い懸念が残存している。",
-      "source_title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzQ1Um9rMGtjZVlTSnVjYUNQa2dObktBdGVnNkstTlh5TFhrcUUtdGhjRHluR2RXcEk2MG1rTmlsTmE2X1FwOVZnWWN2MlNxZ0tSUFpoWHkwdVZ2Z1VFTXFIMnlEV1VYaWxWanB2X2xTZnpLSXJpV3g3WWhiVnlhVDlxRjFmM1JxRnBkMEM3UUtmb3BaXzltMTY5amp1NXZRMWRV?oc=5"
+      "title": "NVIDIAの信用格下げがさらなる売り圧力",
+      "detail": "半導体大手NVIDIAに対し、S&Pが信用格付けの引き下げを行った。このニュースが半導体セクターのネガティブなムードを増幅させ、同社株の下落を通じて市場全体の調整を強める一因となった可能性がある。",
+      "source_title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5"
     }
   ]
 }
