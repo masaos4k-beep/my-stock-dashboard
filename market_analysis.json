@@ -1,23 +1,23 @@
 {
-  "report_date": "2026-12-24",
+  "report_date": "2026-12-25",
   "drivers": [
     {
-      "title": "インフレ指標発表控え警戒感",
-      "detail": "米国株市場では、重要経済指標であるPCE物価指数の公表を控え、投資家が慎重な姿勢を強めている。ハイテク株中心のNASDAQも、この不透明感を背景に市場全体のボラティリティが高まる状況を示唆している。",
+      "title": "米半導体輸出規制強化で調整",
+      "detail": "米国議会によるAI半導体の輸出規制強化法案の可決を受け、NVIDIAなどの主要銘柄に売りが先行し、NASDAQや半導体株指数の下落要因となりました。",
+      "source_title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+    },
+    {
+      "title": "貿易懸念の緩和とAI株回復",
+      "detail": "米中貿易摩擦に関する懸念が一部緩和したことや、AI分野への期待感から、テクノロジー株に買い戻しの動きが見られ、市場を下支えしました。",
+      "source_title": "Stocks Climb on Tech Strength and Easing US-China Trade Tensions",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1gwRjdCQ3lpZDBOdVFYbGxuWHhpdThqaUtINmVCTnF5V2wtZDJBbVZJQlRhbDQ4bzFDcGJpa0dXb0VONzhxWEZ5Zm1GOUJlbGoyNGtrbGN2Vm84eXNxV0hpeEttNDFHLTFueTdjNUVwczJCOHhIU29KTW9rQ3lQa2xEcnRUTUEyc19DVUNrRzR6NE5sbDRaNQ?oc=5"
+    },
+    {
+      "title": "インフレデータによる警戒感",
+      "detail": "発表されたインフレ関連データを受けた金利動向への警戒感から、市場では上値の重い展開や変動の激しい取引が見られました。",
       "source_title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
       "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
-    },
-    {
-      "title": "対中AIチップ輸出規制の余波",
-      "detail": "米国政府によるAI半導体の対中輸出規制強化を巡り、半導体関連株の不透明感が続いている。この規制は市場の懸念材料となっており、関連銘柄の株価変動や業績見通しへの影響が引き続き注目を集めている。",
-      "source_title": "New export controls put global AI chip industry on edge, rattling markets",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5"
-    },
-    {
-      "title": "NVIDIA株への市場の注目",
-      "detail": "NVIDIAに関連するニュースや分析が市場全体の方向性に影響を与えている。大規模な自社株買いの可能性や、一部のアナリストによる見通しの変化などが、AI関連銘柄のセンチメントを左右する要因となっている。",
-      "source_title": "Nvidia Buybacks Could Be the Most Generous of All Time, Beating Apple",
-      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MeGpfLWJNd3BKdklxbzh0U0lqZnBXMHNQa0hDM3BIN0FfUVpoay1zSmU4WFktdXZWaDVqZnhBeHR0YmE4X0VfLTZwd2VLQXhZR2c1amd3NGZnTzlubk9jVm9vSm9QWkZPNnJkdDBmSnE1MVVHUE5uSA?oc=5"
     }
   ]
 }
