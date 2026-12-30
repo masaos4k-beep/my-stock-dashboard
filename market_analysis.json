@@ -1,23 +1,23 @@
 {
-  "report_date": "2026-12-30",
+  "report_date": "2026-12-31",
   "drivers": [
     {
-      "title": "長期金利上昇がハイテク株の重石に",
-      "detail": "米国の長期金利の上昇を受け、相対的な割高感が意識されやすいハイテク株や半導体株に対して売り圧力が強まりました。市場では、金利上昇が将来の成長期待を抑制するとの懸念が広がっています。",
-      "source_title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5"
+      "title": "ハイテク株の調整と米長期金利の上昇",
+      "detail": "ハイテク株への売りが市場の重荷となり、米国債利回りの上昇が投資家の慎重姿勢を強めた。市場全体として金利動向を注視する中、ハイテク銘柄を中心に株価が下落する展開となった。",
+      "source_title": "Stocks Finish Lower on Tech Weakness and Higher Bond Yields",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYndLWDNUMTdSbjZEenZITUxTSFI2TjlMQ1M1Yl9mVXZtMXE4WGljLTBJS3ZsYm1nT3RqN2Fsa3F3X0NjQXcxNFM4VHkwV2RxeV90UnZCeFdWMF9wUC1tQ1hiY1pZWHhCY2FPRFVJSVdrZWQ0RnhzRUd4RWdfRkZZRTFQMzNmOXhrbkRpc3I0VE43dnZIb0ZJYWN3X3NSWHE3TlhvN3B3?oc=5"
     },
     {
-      "title": "AI成長懸念と地政学リスクの台頭",
-      "detail": "AIセクターに対する持続的な成長懸念に加え、米国と中国の緊張関係やキューバをめぐる地政学的リスクが市場の重石となりました。これらの不透明感が投資家のリスク許容度を低下させています。",
+      "title": "AI関連銘柄への懸念が投資家を抑制",
+      "detail": "AIブームの持続性に対する懸念が高まったことに加え、AlphabetによるGemini AIモデルのコード流出といった個別企業の悪材料が重なり、ハイテク株全般の重石となった可能性がある。",
       "source_title": "Equities end lower as AI worries, rising yields stir caution",
       "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
     },
     {
-      "title": "米国債入札の弱さが市場心理を悪化",
-      "detail": "米国債の入札結果が予想を下回る低調な内容となったことを受け、米国の金融政策引き締め継続への警戒感が再燃しました。これが株価全体の重石となり、特にテック株の調整を促す要因となりました。",
-      "source_title": "US Stock Market Today: Dow, S&P 500 and Nasdaq Fall as Weak US$44 Billion Treasury Auction Fuels Rate Concerns",
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WdFpiQ2FpU3hUcElyZXVYU3JTR3JOWjEwUVhsY0lXbGRmUE9lVnNFRXVpLWZ4UjR3TzJILXZzZUNfVnJyV2FpcHBQd1VhRWVTd3NqVzFyaXpjRy1Jd1Z4VDltNXhUWW5fNndJYWlkczh3bl80aVR0NDhyTjdFZw?oc=5"
+      "title": "マイクロンなど半導体関連株の不振",
+      "detail": "半導体大手のマイクロンをはじめ、セクター全体で売りが先行した。AI市場における競争激化や成長性への疑念などが重なり、年初来の軟調な動きを反映して下げを主導する場面が見られた。",
+      "source_title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5"
     }
   ]
 }
