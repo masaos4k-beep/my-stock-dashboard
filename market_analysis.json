@@ -1,21 +1,21 @@
 {
-  "report_date": "2026-12-31",
+  "report_date": "2027-01-01",
   "drivers": [
     {
-      "title": "ハイテク株の調整と米長期金利の上昇",
-      "detail": "ハイテク株への売りが市場の重荷となり、米国債利回りの上昇が投資家の慎重姿勢を強めた。市場全体として金利動向を注視する中、ハイテク銘柄を中心に株価が下落する展開となった。",
+      "title": "大型ハイテク株が軟調で市場全体を押し下げる",
+      "detail": "2026年末の米国株市場において、ハイテク株が継続的に下落し、それが相場全体を押し下げる要因となりました。大型テック銘柄の不調が、市場全体の心理を冷え込ませたことが示唆されます。",
+      "source_title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5"
+    },
+    {
+      "title": "米債利回りの上昇がテック株の重石となる",
+      "detail": "米国債利回りの上昇が、バリュエーション調整を促す形でハイテク株の逆風となりました。成長期待が高いテック銘柄にとって、金利環境の変化がネガティブに作用した可能性があります。",
       "source_title": "Stocks Finish Lower on Tech Weakness and Higher Bond Yields",
       "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYndLWDNUMTdSbjZEenZITUxTSFI2TjlMQ1M1Yl9mVXZtMXE4WGljLTBJS3ZsYm1nT3RqN2Fsa3F3X0NjQXcxNFM4VHkwV2RxeV90UnZCeFdWMF9wUC1tQ1hiY1pZWHhCY2FPRFVJSVdrZWQ0RnhzRUd4RWdfRkZZRTFQMzNmOXhrbkRpc3I0VE43dnZIb0ZJYWN3X3NSWHE3TlhvN3B3?oc=5"
     },
     {
-      "title": "AI関連銘柄への懸念が投資家を抑制",
-      "detail": "AIブームの持続性に対する懸念が高まったことに加え、AlphabetによるGemini AIモデルのコード流出といった個別企業の悪材料が重なり、ハイテク株全般の重石となった可能性がある。",
-      "source_title": "Equities end lower as AI worries, rising yields stir caution",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
-    },
-    {
-      "title": "マイクロンなど半導体関連株の不振",
-      "detail": "半導体大手のマイクロンをはじめ、セクター全体で売りが先行した。AI市場における競争激化や成長性への疑念などが重なり、年初来の軟調な動きを反映して下げを主導する場面が見られた。",
+      "title": "マイクロンなど半導体株の売りが目立つ展開",
+      "detail": "マイクロン・テクノロジーなどの半導体関連株が主導する形でハイテク株の売却が進行しました。AI投資への懸念などが背景にあり、セクター全体の株価低迷を引き起こしたと見られます。",
       "source_title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
       "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5"
     }
